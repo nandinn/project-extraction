@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FFA Stats</title>
+    <style>
+        /* RESET E TRANSPARÊNCIA TOTAL */
+        html, body {
+            margin: 0;
+            padding: 0;
+            width: 100%;
+            height: 100%;
+            background: transparent !important;
+            overflow: hidden;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        .container {
+            display: none;
+            position: fixed;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 500px;
+            background: rgba(30, 32, 40, 0.98);
+            border-radius: 20px;
+            padding: 30px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.6);
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            animation: slideIn 0.3s ease-out;
+        }
+
+        @keyframes slideIn {
+            from {
+                opacity: 0;
+                transform: translate(-50%, -45%);
+            }
+            to {
+                opacity: 1;
+                transform: translate(-50%, -50%);
+            }
+        }
+
+        .header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin-bottom: 25px;
+            padding-bottom: 15px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+        }
+
+        .title {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            color: #fff;
+            font-size: 24px;
+            font-weight: 700;
+        }
+
+        .icon {
+            width: 40px;
+            height: 40px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .icon svg {
+            width: 28px;
+            height: 28px;
+        }
+
+        .close-btn {
+            width: 35px;
+            height: 35px;
+            background: rgba(255, 255, 255, 0.05);
+            border: none;
+            border-radius: 8px;
+            color: #fff;
+            font-size: 20px;
+            cursor: pointer;
+            transition: all 0.3s;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .close-btn:hover {
+            background: rgba(255, 59, 59, 0.2);
+            transform: rotate(90deg);
+        }
+
+        /* Stats View */
+        .stats-container {
+            display: none;
+        }
+
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 15px;
+            margin-bottom: 20px;
+        }
+
+        .stat-card {
+            background: rgba(255, 255, 255, 0.03);
+            padding: 24px 20px;
+            border-radius: 12px;
+            border: 1px solid rgba(255, 255, 255, 0.06);
+            transition: all 0.3s;
+        }
+
+        .stat-card:hover {
+            background: rgba(255, 255, 255, 0.05);
+            transform: translateY(-2px);
+            border-color: rgba(255, 255, 255, 0.1);
+        }
+
+        .stat-label {
+            color: rgba(255, 255, 255, 0.5);
+            font-size: 11px;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            margin-bottom: 8px;
+            font-weight: 600;
+        }
+
+        .stat-value {
+            color: #fff;
+            font-size: 36px;
+            font-weight: 700;
+            line-height: 1;
+        }
+
+        .kd-card {
+            grid-column: span 2;
+            text-align: center;
+            background: rgba(239, 68, 68, 0.08);
+            border: 1px solid rgba(239, 68, 68, 0.2);
+            padding: 28px 20px;
+        }
+
+        .kd-card:hover {
+            background: rgba(239, 68, 68, 0.12);
+            border-color: rgba(239, 68, 68, 0.3);
+        }
+
+        .kd-card .stat-value {
+            font-size: 48px;
+            color: #ef4444;
+        }
+
+        /* Ranking View */
+        .ranking-container {
+            display: none;
+        }
+
+        .ranking-list {
+            max-height: 420px;
+            overflow-y: auto;
+            padding-right: 5px;
+        }
+
+        .ranking-list::-webkit-scrollbar {
+            width: 5px;
+        }
+
+        .ranking-list::-webkit-scrollbar-track {
+            background: rgba(255, 255, 255, 0.03);
+            border-radius: 10px;
+        }
+
+        .ranking-list::-webkit-scrollbar-thumb {
+            background: rgba(255, 255, 255, 0.15);
+            border-radius: 10px;
+        }
+
+        .ranking-list::-webkit-scrollbar-thumb:hover {
+            background: rgba(255, 255, 255, 0.25);
+        }
+
+        .rank-item {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            background: rgba(255, 255, 255, 0.03);
+            padding: 16px;
+            border-radius: 12px;
+            margin-bottom: 10px;
+            border: 1px solid rgba(255, 255, 255, 0.06);
+            transition: all 0.3s;
+            animation: fadeIn 0.3s ease-out forwards;
+            opacity: 0;
+        }
+
+        @keyframes fadeIn {
+            to {
+                opacity: 1;
+            }
+        }
+
+        .rank-item:hover {
+            background: rgba(255, 255, 255, 0.05);
+            transform: translateX(5px);
+            border-color: rgba(255, 255, 255, 0.1);
+        }
+
+        .rank-position {
+            width: 45px;
+            height: 45px;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 700;
+            font-size: 18px;
+            flex-shrink: 0;
+        }
+
+        .rank-1 {
+            background: linear-gradient(135deg, #fbbf24, #f59e0b);
+            color: #000;
+            box-shadow: 0 4px 12px rgba(251, 191, 36, 0.4);
+        }
+
+        .rank-2 {
+            background: linear-gradient(135deg, #94a3b8, #cbd5e1);
+            color: #000;
+            box-shadow: 0 4px 12px rgba(148, 163, 184, 0.4);
+        }
+
+        .rank-3 {
+            background: linear-gradient(135deg, #f97316, #fb923c);
+            color: #fff;
+            box-shadow: 0 4px 12px rgba(249, 115, 22, 0.4);
+        }
+
+        .rank-other {
+            background: rgba(255, 255, 255, 0.08);
+            color: rgba(255, 255, 255, 0.7);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .rank-info {
+            flex: 1;
+        }
+
+        .rank-name {
+            color: #fff;
+            font-size: 16px;
+            font-weight: 600;
+            margin-bottom: 4px;
+        }
+
+        .rank-stats {
+            color: rgba(255, 255, 255, 0.5);
+            font-size: 13px;
+            font-weight: 500;
+        }
+
+        .rank-kd {
+            color: #ef4444;
+            font-size: 18px;
+            font-weight: 700;
+        }
+
+        .empty-message {
+            text-align: center;
+            color: rgba(255, 255, 255, 0.4);
+            padding: 60px 20px;
+            font-size: 15px;
+        }
+    </style>
+</head>
+<body style="background-color: transparent !important;">
+    <div class="container" id="ffaUI">
+        <div class="header">
+            <div class="title">
+                <div class="icon">
+                    <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M12 2C6.48 2 2 6.48 2 12C2 17.52 6.48 22 12 22C17.52 22 22 17.52 22 12C22 6.48 17.52 2 12 2ZM12 20C7.59 20 4 16.41 4 12C4 7.59 7.59 4 12 4C16.41 4 20 7.59 20 12C20 16.41 16.41 20 12 20Z" fill="#ef4444"/>
+                        <path d="M12 6C8.69 6 6 8.69 6 12C6 15.31 8.69 18 12 18C15.31 18 18 15.31 18 12C18 8.69 15.31 6 12 6ZM12 16C9.79 16 8 14.21 8 12C8 9.79 9.79 8 12 8C14.21 8 16 9.79 16 12C16 14.21 14.21 16 12 16Z" fill="#ef4444"/>
+                        <circle cx="12" cy="12" r="3" fill="#ef4444"/>
+                    </svg>
+                </div>
+                <span id="titleText">Minhas Stats</span>
+            </div>
+            <button class="close-btn" onclick="closeUI()">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M18 6L6 18M6 6L18 18" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+                </svg>
+            </button>
+        </div>
+
+        <!-- Stats View -->
+        <div class="stats-container" id="statsView">
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-label">Kills</div>
+                    <div class="stat-value" id="killsValue">0</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-label">Deaths</div>
+                    <div class="stat-value" id="deathsValue">0</div>
+                </div>
+                <div class="stat-card kd-card">
+                    <div class="stat-label">K/D Ratio</div>
+                    <div class="stat-value" id="kdValue">0.00</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Ranking View -->
+        <div class="ranking-container" id="rankingView">
+            <div class="ranking-list" id="rankingList">
+                <!-- Rankings serão inseridos aqui -->
+            </div>
+        </div>
+    </div>
+
+    <script>
+        let currentView = 'stats';
+
+        window.addEventListener('message', function(event) {
+            const data = event.data;
+
+            if (data.action === 'showStats') {
+                showStats(data.stats);
+            } else if (data.action === 'showRanking') {
+                showRanking(data.ranking);
+            } else if (data.action === 'close') {
+                closeUI();
+            }
+        });
+
+        function showStats(stats) {
+            currentView = 'stats';
+            document.getElementById('ffaUI').style.display = 'block';
+            document.getElementById('titleText').textContent = 'Minhas Stats';
+            document.getElementById('statsView').style.display = 'block';
+            document.getElementById('rankingView').style.display = 'none';
+
+            document.getElementById('killsValue').textContent = stats.kills || 0;
+            document.getElementById('deathsValue').textContent = stats.deaths || 0;
+            
+            let kd = stats.deaths > 0 ? (stats.kills / stats.deaths).toFixed(2) : stats.kills.toFixed(2);
+            document.getElementById('kdValue').textContent = kd;
+        }
+
+        function showRanking(ranking) {
+            currentView = 'ranking';
+            document.getElementById('ffaUI').style.display = 'block';
+            document.getElementById('titleText').textContent = 'Ranking FFA';
+            document.getElementById('statsView').style.display = 'none';
+            document.getElementById('rankingView').style.display = 'block';
+
+            const rankingList = document.getElementById('rankingList');
+            rankingList.innerHTML = '';
+
+            if (!ranking || ranking.length === 0) {
+                rankingList.innerHTML = '<div class="empty-message">Nenhum jogador no ranking ainda.</div>';
+                return;
+            }
+
+            ranking.forEach((player, index) => {
+                const item = document.createElement('div');
+                item.className = 'rank-item';
+                item.style.animationDelay = `${index * 0.05}s`;
+
+                let posClass = 'rank-other';
+                if (index === 0) posClass = 'rank-1';
+                else if (index === 1) posClass = 'rank-2';
+                else if (index === 2) posClass = 'rank-3';
+
+                let kd = player.deaths > 0 ? (player.kills / player.deaths).toFixed(2) : player.kills.toFixed(2);
+
+                item.innerHTML = `
+                    <div class="rank-position ${posClass}">${index + 1}</div>
+                    <div class="rank-info">
+                        <div class="rank-name">${player.name}</div>
+                        <div class="rank-stats">${player.kills}K / ${player.deaths}D</div>
+                    </div>
+                    <div class="rank-kd">${kd}</div>
+                `;
+
+                rankingList.appendChild(item);
+            });
+        }
+
+        function closeUI() {
+            document.getElementById('ffaUI').style.display = 'none';
+            fetch(`https://${GetParentResourceName()}/closeUI`, {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({})
+            });
+        }
+
+        document.addEventListener('keydown', function(event) {
+            if (event.key === 'Escape') {
+                closeUI();
+            }
+        });
+    </script>
+</body>
+</html>

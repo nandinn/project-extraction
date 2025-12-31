@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Safezone System</title>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Sora:wght@100..800&display=swap"
+    rel="stylesheet" />
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      overflow: hidden;
+      font-family: 'Montserrat', sans-serif;
+      background: transparent;
+      height: 100vh;
+      width: 100vw;
+      -webkit-touch-callout: none;
+      -webkit-user-select: none;
+      -moz-user-select: none;
+      -ms-user-select: none;
+      user-select: none;
+    }
+
+    /* === BARRA SAFEZONE (BOTTOM) === */
+    .barra-container {
+      position: absolute;
+      bottom: 2rem;
+      left: 50%;
+      transform: translateX(-50%);
+      display: none;
+      flex-direction: column;
+      align-items: center;
+      gap: 0.6rem;
+      font-size: 14px;
+      opacity: 0;
+      transition: opacity 0.5s ease;
+    }
+
+    .barra-container.visible {
+      display: flex;
+      opacity: 1;
+    }
+
+    .barra-container.fade-out {
+      opacity: 0;
+    }
+
+    .alerta {
+      display: flex;
+      align-items: center;
+      gap: 0.4rem;
+      color: #fff;
+    }
+
+    .alerta span {
+      background: #fc043c;
+      padding: 2px 6px;
+      border-radius: 4px;
+      font-weight: 600;
+      text-transform: uppercase;
+      transition: opacity 0.3s ease;
+    }
+
+    .comando-texto {
+      transition: opacity 0.3s ease;
+    }
+
+    .atalhos {
+      display: flex;
+      align-items: center;
+      gap: 0.8rem;
+    }
+
+    .tecla {
+      display: flex;
+      align-items: center;
+      gap: 0.3rem;
+      color: #ffffff;
+      font-weight: 500;
+      position: relative;
+    }
+
+    .tecla span {
+      background: #fc043c;
+      color: #fff;
+      font-weight: 700;
+      padding: 2px 6px;
+      border-radius: 4px;
+    }
+
+    .tecla:not(:last-child)::after {
+      content: "•";
+      color: #fc043c;
+      margin-left: 0.8rem;
+      font-size: 10px;
+      position: relative;
+      top: -1px;
+    }
+
+    /* === TIMER INVULNERABILIDADE (CENTER) === */
+    #timer-container {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      width: 100%;
+      height: 100%;
+      display: none;
+      justify-content: center;
+      align-items: center;
+      background-color: transparent;
+    }
+
+    #all-align {
+      display: flex;
+      width: 100%;
+      height: 100%;
+      padding: 0 827px 50px 827px;
+      flex-direction: column;
+      justify-content: flex-end;
+      align-items: center;
+    }
+
+    #progress-container {
+      display: inline-flex;
+      justify-content: center;
+      align-items: center;
+      gap: 6px;
+    }
+
+    #progress {
+      display: flex;
+      width: 10px;
+      height: 10px;
+      padding: 10px;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      gap: 10px;
+      flex-shrink: 0;
+      aspect-ratio: 1/1;
+      border-radius: 100px;
+      border: 3px solid rgba(255, 255, 255, 0.08);
+    }
+
+    #progress2 {
+      display: flex;
+      width: 36px;
+      height: 36px;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      flex-shrink: 0;
+      aspect-ratio: 1/1;
+      border-radius: 100px;
+      position: relative;
+    }
+
+    .progress-svg {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 36px;
+      height: 36px;
+      transform: rotate(-90deg);
+    }
+
+    .progress-background {
+      fill: none;
+      stroke: rgba(255, 255, 255, 0.08);
+      stroke-width: 3;
+    }
+
+    .progress-fill {
+      fill: none;
+      stroke: #E80638;
+      stroke-width: 3;
+      stroke-linecap: round;
+      stroke-dasharray: 94.2;
+      stroke-dashoffset: 94.2;
+      transition: stroke-dashoffset 0.1s ease-out;
+    }
+
+    #icon {
+      width: 14px;
+      height: 14px;
+      flex-shrink: 0;
+      aspect-ratio: 1/1;
+      stroke-width: 2px;
+      stroke: #E80638;
+      position: relative;
+      z-index: 10;
+    }
+
+    #text {
+      color: #E8E8E8;
+      text-align: center;
+      font-family: Poppins;
+      font-size: 15px;
+      font-style: normal;
+      font-weight: 600;
+      line-height: normal;
+    }
+
+    #seccounds {
+      display: flex;
+      width: auto;
+      padding: 1px 10px;
+      justify-content: center;
+      align-items: center;
+      gap: 10px;
+      border-radius: 6px;
+      background: rgba(255, 255, 255, 0.16);
+    }
+
+    #seccounds-text {
+      color: rgba(255, 255, 255, 0.60);
+      text-align: center;
+      font-family: Poppins;
+      font-size: 12px;
+      font-style: normal;
+      font-weight: 600;
+      line-height: normal;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- BARRA SAFEZONE -->
+  <div class="barra-container" id="safezone-bar">
+    <div class="alerta">
+      <svg width="16" height="16" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <g>
+          <path fill="#fc043c" d="M102.49,0c0,27.414,0,104.166,0,137.062c0,112.391,99.33,156.25,153.51,156.25 c54.18,0,153.51-43.859,153.51-156.25c0-32.896,0-109.648,0-137.062H102.49z M256.289,50.551l-68.164,29.768v98.474l-0.049,19.53 c-0.526-0.112-47.274-10.112-47.274-78.391c0-28.17,0-69.6,0-69.6h60.385L256.289,50.551z"></path>
+          <polygon fill="#fc043c" points="315.473,400.717 291.681,367.482 279.791,318.506 256,322.004 232.209,318.506 220.314,367.482 205.347,388.394 196.527,400.476 196.699,400.476 196.527,400.717"></polygon>
+          <polygon fill="#fc043c" points="366.93,432.24 366.93,432 145.07,432 145.07,511.598 145.07,511.76 145.07,511.76 145.07,512 366.93,512 366.93,432.402 366.93,432.24"></polygon>
+          <path fill="#fc043c" d="M511.638,96.668c-0.033-1.268-0.068-2.336-0.068-3.174V45.1h-73.889v38.736h35.152v9.658 c0,1.127,0.037,2.557,0.086,4.258c0.389,13.976,1.303,46.707-21.545,70.203c-5.121,5.266-11.221,9.787-18.219,13.613 c-3.883,17.635-10.109,33.564-18.104,47.814c26.561-6.406,48.026-17.898,64.096-34.422 C513.402,159.734,512.121,113.918,511.638,96.668z"></path>
+          <path fill="#fc043c" d="M60.625,167.955c-22.848-23.496-21.934-56.227-21.541-70.203c0.047-1.701,0.082-3.131,0.082-4.258v-9.658 h34.842h0.07l0,0h0.24V45.1H0.43v48.394c0,0.838-0.032,1.906-0.068,3.174c-0.482,17.25-1.76,63.066,32.494,98.293 c16.068,16.524,37.531,28.014,64.092,34.422c-7.996-14.25-14.22-30.182-18.103-47.816C71.846,177.74,65.746,173.221,60.625,167.955z"></path>
+        </g>
+      </svg>
+      <span id="comando" style="display: none;">/paleto</span>
+      <span id="texto-comando" class="comando-texto">PARA TROCAR DE SAFE-ZONE.</span>
+    </div>
+    <div class="atalhos">
+      <div class="tecla"><span>F1</span> ARMAS</div>
+      <div class="tecla"><span>F2</span> VEÍCULOS</div>
+      <div class="tecla"><span>F3</span> SKINS</div>
+    </div>
+  </div>
+
+  <!-- TIMER INVULNERABILIDADE -->
+  <div id="timer-container">
+    <div id="all-align">
+      <div id="progress-container">
+        <div id="progress">
+          <div id="progress2">
+            <!-- SVG Progress Circle -->
+            <svg class="progress-svg" viewBox="0 0 36 36">
+              <!-- Background circle -->
+              <circle class="progress-background" cx="18" cy="18" r="15"></circle>
+              <!-- Progress circle -->
+              <circle class="progress-fill" cx="18" cy="18" r="15" id="progress-circle"></circle>
+            </svg>
+            
+            <!-- Shield Icon -->
+            <svg id="icon" xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 14 14" fill="none">
+              <path
+                d="M7.01465 1.26367C7.12414 1.34605 7.2422 1.41631 7.36621 1.47461L7.44824 1.51367L7.4502 1.51465C7.59865 1.58397 7.74531 1.65065 7.88965 1.71582L7.8916 1.71777L8.05957 1.79199L8.06152 1.79395C8.20431 1.85749 8.34567 1.91816 8.48438 1.97754L8.48633 1.97949L8.64648 2.04688L8.64941 2.04785C8.95093 2.17481 9.24331 2.29258 9.52539 2.39941L9.52832 2.40039L9.6748 2.45508L9.67773 2.45605C9.75373 2.4842 9.82971 2.51144 9.9043 2.53809C10.596 2.78517 11.5262 3.14092 12.5732 3.25977C12.7907 3.28447 12.9466 3.47477 12.9365 3.67969C12.8397 5.65659 12.2884 7.23782 11.2334 9.05762C10.1867 10.8632 8.84206 12.1074 7.21875 12.8174L7.16602 12.8398C7.06073 12.8853 6.94143 12.8858 6.83594 12.8408C5.19128 12.1377 3.82613 10.8852 2.7666 9.05762C1.71165 7.23782 1.16033 5.65659 1.06348 3.67969C1.05344 3.47477 1.20933 3.28447 1.42676 3.25977C2.47379 3.14092 3.40405 2.78517 4.0957 2.53809C4.66708 2.33397 5.28206 2.08509 5.93848 1.79297L5.94141 1.79199L6.1084 1.7168L6.11133 1.71582C6.16895 1.6898 6.22688 1.6634 6.28516 1.63672L6.28809 1.63574L6.45898 1.55664L6.46191 1.55566C6.54978 1.5149 6.63822 1.47291 6.72754 1.43066C6.82807 1.38312 6.92149 1.32439 7.01074 1.26074L7.01465 1.26367Z"
+                stroke="#E80638" stroke-width="2" />
+            </svg>
+          </div>
+        </div>
+
+        <span id="text">Invulnerável</span>
+
+        <div id="seccounds">
+          <span id="seccounds-text">10 segundos</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // === SISTEMA SAFEZONE ===
+    class SafezoneManager {
+      constructor() {
+        this.safezoneBar = document.getElementById('safezone-bar');
+        this.phraseInterval = null;
+        this.currentPhraseIndex = 0;
+        this.currentZoneCommand = "/paleto";
+        
+        this.frasesGlobais = [
+          { comando: null, texto: "PARA TROCAR DE SAFE-ZONE." },
+          { comando: "/report", texto: "PARA REPORTAR UM JOGADOR" },
+          { comando: "/reset", texto: "PARA TROCAR SUA APARENCIA APOS LOGAR" },
+          { comando: null, texto: "Bem vindo ao beta aproveite o servidor!" },
+          { comando: null, texto: "Discord.gg/enemygg para saber das novidades" }
+        ];
+      }
+
+      updatePhrase() {
+        const textoElemento = document.getElementById('texto-comando');
+        const comandoElemento = document.getElementById('comando');
+        
+        // Fade out
+        textoElemento.style.opacity = '0';
+        comandoElemento.style.opacity = '0';
+        
+        setTimeout(() => {
+          const fraseAtual = this.frasesGlobais[this.currentPhraseIndex];
+          
+          textoElemento.textContent = fraseAtual.texto;
+          
+          if (fraseAtual.comando) {
+            comandoElemento.textContent = fraseAtual.comando;
+            comandoElemento.style.display = 'inline';
+          } else if (fraseAtual.texto === "PARA TROCAR DE SAFE-ZONE.") {
+            comandoElemento.textContent = this.currentZoneCommand;
+            comandoElemento.style.display = 'inline';
+          } else {
+            comandoElemento.style.display = 'none';
+          }
+          
+          // Fade in
+          textoElemento.style.opacity = '1';
+          comandoElemento.style.opacity = '1';
+          
+          this.currentPhraseIndex = (this.currentPhraseIndex + 1) % this.frasesGlobais.length;
+        }, 150);
+      }
+
+      startPhraseRotation() {
+        if (this.phraseInterval) {
+          clearInterval(this.phraseInterval);
+        }
+        
+        this.updatePhrase();
+        this.phraseInterval = setInterval(() => this.updatePhrase(), 5000);
+      }
+
+      stopPhraseRotation() {
+        if (this.phraseInterval) {
+          clearInterval(this.phraseInterval);
+          this.phraseInterval = null;
+        }
+      }
+
+      showSafezone(commandText) {
+        if (commandText) {
+          this.currentZoneCommand = commandText;
+        }
+        
+        this.safezoneBar.classList.remove('fade-out');
+        this.safezoneBar.classList.add('visible');
+        this.startPhraseRotation();
+        
+        console.log('Safezone mostrada');
+      }
+
+      hideSafezone() {
+        this.stopPhraseRotation();
+        this.safezoneBar.classList.add('fade-out');
+        
+        setTimeout(() => {
+          this.safezoneBar.classList.remove('visible');
+        }, 500);
+        
+        console.log('Safezone escondida - iniciando timer de invulnerabilidade');
+      }
+    }
+
+    // === SISTEMA TIMER ===
+    class ProgressTimer {
+      constructor() {
+        this.duration = 10000;
+        this.interval = null;
+        this.startTime = null;
+        this.isRunning = false;
+        
+        this.timerContainer = document.getElementById('timer-container');
+        this.progressCircle = document.getElementById('progress-circle');
+        this.secondsText = document.getElementById('seccounds-text');
+        
+        this.circumference = 2 * Math.PI * 15;
+        this.progressCircle.style.strokeDasharray = this.circumference;
+        this.progressCircle.style.strokeDashoffset = this.circumference;
+      }
+      
+      start() {
+        if (this.isRunning) return;
+        
+        console.log('Timer de invulnerabilidade iniciado - 10 segundos');
+        
+        this.isRunning = true;
+        this.startTime = Date.now();
+        this.timerContainer.style.display = 'flex';
+        
+        this.interval = setInterval(() => {
+          this.update();
+        }, 50);
+      }
+      
+      update() {
+        const elapsed = Date.now() - this.startTime;
+        const remaining = Math.max(0, this.duration - elapsed);
+        const progress = (this.duration - remaining) / this.duration;
+        
+        const secondsLeft = Math.ceil(remaining / 1000);
+        this.secondsText.textContent = `${secondsLeft} segundo${secondsLeft !== 1 ? 's' : ''}`;
+        
+        this.updateCircularProgress(progress);
+        
+        if (remaining <= 0) {
+          this.complete();
+        }
+      }
+      
+      updateCircularProgress(progress) {
+        const offset = this.circumference - (progress * this.circumference);
+        this.progressCircle.style.strokeDashoffset = offset;
+      }
+      
+      complete() {
+        console.log('Timer de invulnerabilidade completado');
+        
+        this.stop();
+        this.timerContainer.style.display = 'none';
+        this.resetProgress();
+      }
+      
+      stop() {
+        if (this.interval) {
+          clearInterval(this.interval);
+          this.interval = null;
+        }
+        this.isRunning = false;
+      }
+      
+      resetProgress() {
+        this.progressCircle.style.strokeDashoffset = this.circumference;
+        this.secondsText.textContent = '10 segundos';
+      }
+
+      forceStop() {
+        console.log('Timer de invulnerabilidade cancelado');
+        this.stop();
+        this.timerContainer.style.display = 'none';
+        this.resetProgress();
+      }
+    }
+
+    // === INTEGRAÇÃO DOS SISTEMAS ===
+    const safezoneManager = new SafezoneManager();
+    const progressTimer = new ProgressTimer();
+
+    // Listener para mensagens do Lua
+    window.addEventListener('message', (event) => {
+      const data = event.data;
+      
+      if (data.action === "show") {
+        // Entrou na safezone
+        progressTimer.forceStop(); // Para o timer se estiver rodando
+        safezoneManager.showSafezone(data.commandText);
+        
+      } else if (data.action === "hide") {
+        // Saiu da safezone
+        safezoneManager.hideSafezone();
+        
+        // Inicia timer de invulnerabilidade após 500ms (tempo do fade da safezone)
+        setTimeout(() => {
+          progressTimer.start();
+        }, 500);
+      }
+    });
+
+    // === FUNÇÕES GLOBAIS PARA TESTE ===
+    window.testShowSafezone = () => {
+      safezoneManager.showSafezone("/paleto");
+    };
+
+    window.testHideSafezone = () => {
+      safezoneManager.hideSafezone();
+      setTimeout(() => progressTimer.start(), 500);
+    };
+
+    window.testTimer = () => {
+      progressTimer.start();
+    };
+
+    window.testStopTimer = () => {
+      progressTimer.forceStop();
+    };
+  </script>
+</body>
+</html>

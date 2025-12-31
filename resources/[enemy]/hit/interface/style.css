@@ -1,0 +1,50 @@
+@import url('https://fonts.googleapis.com/css2?family=Rajdhani:wght@600&display=swap');
+
+.boxDamage {
+  position: absolute;
+  font-family: 'Rajdhani', sans-serif;
+  font-size: 22px;
+  font-weight: 600;
+  animation: damageFloat 1s ease-out forwards;
+  z-index: 1000;
+  user-select: none;
+  pointer-events: none;
+  opacity: 0;
+  transform: translate(-50%, -50%) scale(1.4);
+  white-space: nowrap;
+}
+
+html, body {
+  overflow-x: hidden;
+}
+
+.redDamage {
+  color: #ffffff;
+}
+
+.whiteDamage {
+  color: #eaeaea;
+}
+
+.critDamage {
+  color: #ff0000;
+}
+
+@keyframes damageFloat {
+  0% {
+    transform: translate(-50%, -50%) scale(1.6);
+    opacity: 0;
+  }
+  20% {
+    transform: translate(-50%, -60%) scale(1.1);
+    opacity: 1;
+  }
+  80% {
+    transform: translate(-50%, -75%) scale(1.0);
+    opacity: 0.7;
+  }
+  100% {
+    transform: translate(-50%, -85%) scale(0.95);
+    opacity: 0;
+  }
+}

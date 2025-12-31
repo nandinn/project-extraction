@@ -1,0 +1,777 @@
+<?xml version="1.0" encoding="UTF-8"?>
+    
+<CVehicleModelInfoVarGlobal> 
+   <Sirens>
+		<Item>
+		  <id value="253" />
+		  <name>landing lights</name>
+		  <timeMultiplier value="1" />
+		  <lightFalloffMax value="10" />
+		  <lightFalloffExponent value="10" />
+		  <lightInnerConeAngle value="2.29061" />
+		  <lightOuterConeAngle value="70" />
+		  <lightOffset value="0" />
+		  <textureName>VehicleLight_sirenlight</textureName>
+		  <sequencerBpm value="150" />
+		  <leftHeadLight>
+			<sequencer value="2863311530" />
+		  </leftHeadLight>
+		  <rightHeadLight>
+			<sequencer value="1431655765" />
+		  </rightHeadLight>
+		  <leftTailLight>
+			<sequencer value="0" />
+		  </leftTailLight>
+		  <rightTailLight>
+			<sequencer value="0" />
+		  </rightTailLight>
+		  <leftHeadLightMultiples value="1" />
+		  <rightHeadLightMultiples value="1" />
+		  <leftTailLightMultiples value="0" />
+		  <rightTailLightMultiples value="0" />
+		  <useRealLights value="true" />
+		  <sirens>
+			<Item>
+			  <!-- Siren 1 -->
+			  <rotation>
+				<delta value="0" />
+				<start value="0" />
+				<speed value="0" />
+				<sequencer value="0" />
+				<multiples value="0" />
+				<direction value="false" />
+				<syncToBpm value="false" />
+			  </rotation>
+			  <flashiness>
+				<delta value="0" />
+				<start value="0" />
+				<speed value="0" />
+				<sequencer value="0" />
+				<multiples value="0" />
+				<direction value="false" />
+				<syncToBpm value="false" />
+			  </flashiness>
+			  <corona>
+				<intensity value="0" />
+				<size value="0" />
+				<pull value="0" />
+				<faceCamera value="false" />
+			  </corona>
+			  <color value="0xFFFFFFFF" />
+			  <intensity value="0" />
+			  <lightGroup value="0" />
+			  <rotate value="false" />
+			  <scale value="false" />
+			  <scaleFactor value="0" />
+			  <flash value="false" />
+			  <light value="false" />
+			  <spotLight value="false" />
+			  <castShadows value="false" />
+			</Item>
+			<Item>
+			  <!-- Siren 2 -->
+			  <rotation>
+				<delta value="0" />
+				<start value="0" />
+				<speed value="0" />
+				<sequencer value="0" />
+				<multiples value="0" />
+				<direction value="false" />
+				<syncToBpm value="false" />
+			  </rotation>
+			  <flashiness>
+				<delta value="0" />
+				<start value="0" />
+				<speed value="0" />
+				<sequencer value="0" />
+				<multiples value="0" />
+				<direction value="false" />
+				<syncToBpm value="false" />
+			  </flashiness>
+			  <corona>
+				<intensity value="0" />
+				<size value="0" />
+				<pull value="0" />
+				<faceCamera value="false" />
+			  </corona>
+			  <color value="0xFFFFFFFF" />
+			  <intensity value="0" />
+			  <lightGroup value="0" />
+			  <rotate value="false" />
+			  <scale value="false" />
+			  <scaleFactor value="0" />
+			  <flash value="false" />
+			  <light value="false" />
+			  <spotLight value="false" />
+			  <castShadows value="false" />
+			</Item>
+			<Item>
+			  <!-- Siren 3 -->
+			  <rotation>
+				<delta value="0" />
+				<start value="0" />
+				<speed value="0" />
+				<sequencer value="0" />
+				<multiples value="0" />
+				<direction value="false" />
+				<syncToBpm value="false" />
+			  </rotation>
+			  <flashiness>
+				<delta value="0" />
+				<start value="0" />
+				<speed value="0" />
+				<sequencer value="0" />
+				<multiples value="0" />
+				<direction value="false" />
+				<syncToBpm value="false" />
+			  </flashiness>
+			  <corona>
+				<intensity value="0" />
+				<size value="0" />
+				<pull value="0" />
+				<faceCamera value="false" />
+			  </corona>
+			  <color value="0xFFFFFFFF" />
+			  <intensity value="0" />
+			  <lightGroup value="0" />
+			  <rotate value="false" />
+			  <scale value="false" />
+			  <scaleFactor value="0" />
+			  <flash value="false" />
+			  <light value="false" />
+			  <spotLight value="false" />
+			  <castShadows value="false" />
+			</Item>
+			<Item>
+			  <!-- Siren 4 -->
+			  <rotation>
+				<delta value="0" />
+				<start value="0" />
+				<speed value="0" />
+				<sequencer value="0" />
+				<multiples value="0" />
+				<direction value="false" />
+				<syncToBpm value="false" />
+			  </rotation>
+			  <flashiness>
+				<delta value="0" />
+				<start value="0" />
+				<speed value="0" />
+				<sequencer value="0" />
+				<multiples value="0" />
+				<direction value="false" />
+				<syncToBpm value="false" />
+			  </flashiness>
+			  <corona>
+				<intensity value="0" />
+				<size value="0" />
+				<pull value="0" />
+				<faceCamera value="false" />
+			  </corona>
+			  <color value="0xFFFFFFFF" />
+			  <intensity value="0" />
+			  <lightGroup value="0" />
+			  <rotate value="false" />
+			  <scale value="false" />
+			  <scaleFactor value="0" />
+			  <flash value="false" />
+			  <light value="false" />
+			  <spotLight value="false" />
+			  <castShadows value="false" />
+			</Item>
+			<Item>
+			  <!-- Siren 5 -->
+			  <rotation>
+				<delta value="0" />
+				<start value="0" />
+				<speed value="0" />
+				<sequencer value="0" />
+				<multiples value="0" />
+				<direction value="false" />
+				<syncToBpm value="false" />
+			  </rotation>
+			  <flashiness>
+				<delta value="0" />
+				<start value="0" />
+				<speed value="0" />
+				<sequencer value="0" />
+				<multiples value="0" />
+				<direction value="false" />
+				<syncToBpm value="false" />
+			  </flashiness>
+			  <corona>
+				<intensity value="0" />
+				<size value="0" />
+				<pull value="0" />
+				<faceCamera value="false" />
+			  </corona>
+			  <color value="0xFFFFFFFF" />
+			  <intensity value="0" />
+			  <lightGroup value="0" />
+			  <rotate value="false" />
+			  <scale value="false" />
+			  <scaleFactor value="0" />
+			  <flash value="false" />
+			  <light value="false" />
+			  <spotLight value="false" />
+			  <castShadows value="false" />
+			</Item>
+			<Item>
+			  <!-- Siren 6 -->
+			  <rotation>
+				<delta value="0" />
+				<start value="0" />
+				<speed value="0" />
+				<sequencer value="0" />
+				<multiples value="0" />
+				<direction value="false" />
+				<syncToBpm value="false" />
+			  </rotation>
+			  <flashiness>
+				<delta value="0" />
+				<start value="0" />
+				<speed value="0" />
+				<sequencer value="0" />
+				<multiples value="0" />
+				<direction value="false" />
+				<syncToBpm value="false" />
+			  </flashiness>
+			  <corona>
+				<intensity value="0" />
+				<size value="0" />
+				<pull value="0" />
+				<faceCamera value="false" />
+			  </corona>
+			  <color value="0xFFFFFFFF" />
+			  <intensity value="0" />
+			  <lightGroup value="0" />
+			  <rotate value="false" />
+			  <scale value="false" />
+			  <scaleFactor value="0" />
+			  <flash value="false" />
+			  <light value="false" />
+			  <spotLight value="false" />
+			  <castShadows value="false" />
+			</Item>
+			<Item>
+			  <!-- Siren 7 -->
+			  <rotation>
+				<delta value="0" />
+				<start value="0" />
+				<speed value="0" />
+				<sequencer value="0" />
+				<multiples value="0" />
+				<direction value="false" />
+				<syncToBpm value="false" />
+			  </rotation>
+			  <flashiness>
+				<delta value="0" />
+				<start value="0" />
+				<speed value="0" />
+				<sequencer value="0" />
+				<multiples value="0" />
+				<direction value="false" />
+				<syncToBpm value="false" />
+			  </flashiness>
+			  <corona>
+				<intensity value="0" />
+				<size value="0" />
+				<pull value="0" />
+				<faceCamera value="false" />
+			  </corona>
+			  <color value="0xFFFFFFFF" />
+			  <intensity value="0" />
+			  <lightGroup value="0" />
+			  <rotate value="false" />
+			  <scale value="false" />
+			  <scaleFactor value="0" />
+			  <flash value="false" />
+			  <light value="false" />
+			  <spotLight value="false" />
+			  <castShadows value="false" />
+			</Item>
+			<Item>
+			  <!-- Siren 8 -->
+			  <rotation>
+				<delta value="0" />
+				<start value="0" />
+				<speed value="0" />
+				<sequencer value="0" />
+				<multiples value="0" />
+				<direction value="false" />
+				<syncToBpm value="false" />
+			  </rotation>
+			  <flashiness>
+				<delta value="0" />
+				<start value="0" />
+				<speed value="0" />
+				<sequencer value="0" />
+				<multiples value="0" />
+				<direction value="false" />
+				<syncToBpm value="false" />
+			  </flashiness>
+			  <corona>
+				<intensity value="0" />
+				<size value="0" />
+				<pull value="0" />
+				<faceCamera value="false" />
+			  </corona>
+			  <color value="0xFFFFFFFF" />
+			  <intensity value="0" />
+			  <lightGroup value="0" />
+			  <rotate value="false" />
+			  <scale value="false" />
+			  <scaleFactor value="0" />
+			  <flash value="false" />
+			  <light value="false" />
+			  <spotLight value="false" />
+			  <castShadows value="false" />
+			</Item>
+			<Item>
+			  <!-- Siren 9 -->
+			  <rotation>
+				<delta value="0" />
+				<start value="0" />
+				<speed value="0" />
+				<sequencer value="0" />
+				<multiples value="0" />
+				<direction value="false" />
+				<syncToBpm value="false" />
+			  </rotation>
+			  <flashiness>
+				<delta value="0" />
+				<start value="0" />
+				<speed value="0" />
+				<sequencer value="0" />
+				<multiples value="0" />
+				<direction value="false" />
+				<syncToBpm value="false" />
+			  </flashiness>
+			  <corona>
+				<intensity value="0" />
+				<size value="0" />
+				<pull value="0" />
+				<faceCamera value="false" />
+			  </corona>
+			  <color value="0xFFFFFFFF" />
+			  <intensity value="0" />
+			  <lightGroup value="0" />
+			  <rotate value="false" />
+			  <scale value="false" />
+			  <scaleFactor value="0" />
+			  <flash value="false" />
+			  <light value="false" />
+			  <spotLight value="false" />
+			  <castShadows value="false" />
+			</Item>
+			<Item>
+			  <!-- Siren 10 -->
+			  <rotation>
+				<delta value="0" />
+				<start value="0" />
+				<speed value="0" />
+				<sequencer value="0" />
+				<multiples value="0" />
+				<direction value="false" />
+				<syncToBpm value="false" />
+			  </rotation>
+			  <flashiness>
+				<delta value="0" />
+				<start value="0" />
+				<speed value="0" />
+				<sequencer value="0" />
+				<multiples value="0" />
+				<direction value="false" />
+				<syncToBpm value="false" />
+			  </flashiness>
+			  <corona>
+				<intensity value="0" />
+				<size value="0" />
+				<pull value="0" />
+				<faceCamera value="false" />
+			  </corona>
+			  <color value="0xFFFFFFFF" />
+			  <intensity value="0" />
+			  <lightGroup value="0" />
+			  <rotate value="false" />
+			  <scale value="false" />
+			  <scaleFactor value="0" />
+			  <flash value="false" />
+			  <light value="false" />
+			  <spotLight value="false" />
+			  <castShadows value="false" />
+			</Item>
+			<Item>
+			  <!-- Siren 11 -->
+			  <rotation>
+				<delta value="0" />
+				<start value="0" />
+				<speed value="0" />
+				<sequencer value="0" />
+				<multiples value="0" />
+				<direction value="false" />
+				<syncToBpm value="false" />
+			  </rotation>
+			  <flashiness>
+				<delta value="0" />
+				<start value="0" />
+				<speed value="0" />
+				<sequencer value="0" />
+				<multiples value="0" />
+				<direction value="false" />
+				<syncToBpm value="false" />
+			  </flashiness>
+			  <corona>
+				<intensity value="0" />
+				<size value="0" />
+				<pull value="0" />
+				<faceCamera value="false" />
+			  </corona>
+			  <color value="0xFFFFFFFF" />
+			  <intensity value="0" />
+			  <lightGroup value="0" />
+			  <rotate value="false" />
+			  <scale value="false" />
+			  <scaleFactor value="0" />
+			  <flash value="false" />
+			  <light value="false" />
+			  <spotLight value="false" />
+			  <castShadows value="false" />
+			</Item>
+			<Item>
+			  <!-- Siren 12 -->
+			  <rotation>
+				<delta value="0" />
+				<start value="0" />
+				<speed value="0" />
+				<sequencer value="0" />
+				<multiples value="0" />
+				<direction value="false" />
+				<syncToBpm value="false" />
+			  </rotation>
+			  <flashiness>
+				<delta value="0" />
+				<start value="0" />
+				<speed value="0" />
+				<sequencer value="0" />
+				<multiples value="0" />
+				<direction value="false" />
+				<syncToBpm value="false" />
+			  </flashiness>
+			  <corona>
+				<intensity value="0" />
+				<size value="0" />
+				<pull value="0" />
+				<faceCamera value="false" />
+			  </corona>
+			  <color value="0xFFFFFFFF" />
+			  <intensity value="0" />
+			  <lightGroup value="0" />
+			  <rotate value="false" />
+			  <scale value="false" />
+			  <scaleFactor value="0" />
+			  <flash value="false" />
+			  <light value="false" />
+			  <spotLight value="false" />
+			  <castShadows value="false" />
+			</Item>
+			<Item>
+			  <!-- Siren 13 -->
+			  <rotation>
+				<delta value="0" />
+				<start value="0" />
+				<speed value="0" />
+				<sequencer value="0" />
+				<multiples value="0" />
+				<direction value="false" />
+				<syncToBpm value="false" />
+			  </rotation>
+			  <flashiness>
+				<delta value="0" />
+				<start value="0" />
+				<speed value="0" />
+				<sequencer value="0" />
+				<multiples value="0" />
+				<direction value="false" />
+				<syncToBpm value="false" />
+			  </flashiness>
+			  <corona>
+				<intensity value="0" />
+				<size value="0" />
+				<pull value="0" />
+				<faceCamera value="false" />
+			  </corona>
+			  <color value="0xFFFFFFFF" />
+			  <intensity value="0" />
+			  <lightGroup value="0" />
+			  <rotate value="false" />
+			  <scale value="false" />
+			  <scaleFactor value="0" />
+			  <flash value="false" />
+			  <light value="false" />
+			  <spotLight value="false" />
+			  <castShadows value="false" />
+			</Item>
+			<Item>
+			  <!-- Siren 14 -->
+			  <rotation>
+				<delta value="0" />
+				<start value="0" />
+				<speed value="0" />
+				<sequencer value="0" />
+				<multiples value="0" />
+				<direction value="false" />
+				<syncToBpm value="false" />
+			  </rotation>
+			  <flashiness>
+				<delta value="0" />
+				<start value="0" />
+				<speed value="0" />
+				<sequencer value="0" />
+				<multiples value="0" />
+				<direction value="false" />
+				<syncToBpm value="false" />
+			  </flashiness>
+			  <corona>
+				<intensity value="0" />
+				<size value="0" />
+				<pull value="0" />
+				<faceCamera value="false" />
+			  </corona>
+			  <color value="0xFFFFFFFF" />
+			  <intensity value="0" />
+			  <lightGroup value="0" />
+			  <rotate value="false" />
+			  <scale value="false" />
+			  <scaleFactor value="0" />
+			  <flash value="false" />
+			  <light value="false" />
+			  <spotLight value="false" />
+			  <castShadows value="false" />
+			</Item>
+			<Item>
+			  <!-- Siren 15 -->
+			  <rotation>
+				<delta value="0" />
+				<start value="0" />
+				<speed value="0" />
+				<sequencer value="0" />
+				<multiples value="0" />
+				<direction value="false" />
+				<syncToBpm value="false" />
+			  </rotation>
+			  <flashiness>
+				<delta value="0" />
+				<start value="0" />
+				<speed value="0" />
+				<sequencer value="0" />
+				<multiples value="0" />
+				<direction value="false" />
+				<syncToBpm value="false" />
+			  </flashiness>
+			  <corona>
+				<intensity value="0" />
+				<size value="0" />
+				<pull value="0" />
+				<faceCamera value="false" />
+			  </corona>
+			  <color value="0xFFFFFFFF" />
+			  <intensity value="0" />
+			  <lightGroup value="0" />
+			  <rotate value="false" />
+			  <scale value="false" />
+			  <scaleFactor value="0" />
+			  <flash value="false" />
+			  <light value="false" />
+			  <spotLight value="false" />
+			  <castShadows value="false" />
+			</Item>
+			<Item>
+			  <!-- Siren 16 -->
+			  <rotation>
+				<delta value="0" />
+				<start value="0" />
+				<speed value="0" />
+				<sequencer value="0" />
+				<multiples value="0" />
+				<direction value="false" />
+				<syncToBpm value="false" />
+			  </rotation>
+			  <flashiness>
+				<delta value="0" />
+				<start value="0" />
+				<speed value="0" />
+				<sequencer value="0" />
+				<multiples value="0" />
+				<direction value="false" />
+				<syncToBpm value="false" />
+			  </flashiness>
+			  <corona>
+				<intensity value="0" />
+				<size value="0" />
+				<pull value="0" />
+				<faceCamera value="false" />
+			  </corona>
+			  <color value="0xFFFFFFFF" />
+			  <intensity value="0" />
+			  <lightGroup value="0" />
+			  <rotate value="false" />
+			  <scale value="false" />
+			  <scaleFactor value="0" />
+			  <flash value="false" />
+			  <light value="false" />
+			  <spotLight value="false" />
+			  <castShadows value="false" />
+			</Item>
+			<Item>
+			  <!-- Siren 17 -->
+			  <rotation>
+				<delta value="0" />
+				<start value="0" />
+				<speed value="0" />
+				<sequencer value="0" />
+				<multiples value="0" />
+				<direction value="false" />
+				<syncToBpm value="false" />
+			  </rotation>
+			  <flashiness>
+				<delta value="0" />
+				<start value="0" />
+				<speed value="0" />
+				<sequencer value="0" />
+				<multiples value="0" />
+				<direction value="false" />
+				<syncToBpm value="false" />
+			  </flashiness>
+			  <corona>
+				<intensity value="0" />
+				<size value="0" />
+				<pull value="0" />
+				<faceCamera value="false" />
+			  </corona>
+			  <color value="0xFFFFFFFF" />
+			  <intensity value="0" />
+			  <lightGroup value="0" />
+			  <rotate value="false" />
+			  <scale value="false" />
+			  <scaleFactor value="0" />
+			  <flash value="false" />
+			  <light value="false" />
+			  <spotLight value="false" />
+			  <castShadows value="false" />
+			</Item>
+			<Item>
+			  <!-- Siren 18 -->
+			  <rotation>
+				<delta value="0" />
+				<start value="0" />
+				<speed value="0" />
+				<sequencer value="0" />
+				<multiples value="0" />
+				<direction value="false" />
+				<syncToBpm value="false" />
+			  </rotation>
+			  <flashiness>
+				<delta value="0" />
+				<start value="0" />
+				<speed value="0" />
+				<sequencer value="0" />
+				<multiples value="0" />
+				<direction value="false" />
+				<syncToBpm value="false" />
+			  </flashiness>
+			  <corona>
+				<intensity value="0" />
+				<size value="0" />
+				<pull value="0" />
+				<faceCamera value="false" />
+			  </corona>
+			  <color value="0xFFFFFFFF" />
+			  <intensity value="0" />
+			  <lightGroup value="0" />
+			  <rotate value="false" />
+			  <scale value="false" />
+			  <scaleFactor value="0" />
+			  <flash value="false" />
+			  <light value="false" />
+			  <spotLight value="false" />
+			  <castShadows value="false" />
+			</Item>
+			<Item>
+			  <!-- Siren 19 -->
+			  <rotation>
+				<delta value="0" />
+				<start value="0" />
+				<speed value="0" />
+				<sequencer value="0" />
+				<multiples value="0" />
+				<direction value="false" />
+				<syncToBpm value="false" />
+			  </rotation>
+			  <flashiness>
+				<delta value="0" />
+				<start value="0" />
+				<speed value="0" />
+				<sequencer value="0" />
+				<multiples value="0" />
+				<direction value="false" />
+				<syncToBpm value="false" />
+			  </flashiness>
+			  <corona>
+				<intensity value="0" />
+				<size value="0" />
+				<pull value="0" />
+				<faceCamera value="false" />
+			  </corona>
+			  <color value="0xFFFFFFFF" />
+			  <intensity value="0" />
+			  <lightGroup value="0" />
+			  <rotate value="false" />
+			  <scale value="false" />
+			  <scaleFactor value="0" />
+			  <flash value="false" />
+			  <light value="false" />
+			  <spotLight value="false" />
+			  <castShadows value="false" />
+			</Item>
+			<Item>
+			  <!-- Siren 20 -->
+			  <rotation>
+				<delta value="0" />
+				<start value="0" />
+				<speed value="0" />
+				<sequencer value="0" />
+				<multiples value="0" />
+				<direction value="false" />
+				<syncToBpm value="false" />
+			  </rotation>
+			  <flashiness>
+				<delta value="0" />
+				<start value="0" />
+				<speed value="0" />
+				<sequencer value="0" />
+				<multiples value="0" />
+				<direction value="false" />
+				<syncToBpm value="false" />
+			  </flashiness>
+			  <corona>
+				<intensity value="0" />
+				<size value="0" />
+				<pull value="0" />
+				<faceCamera value="false" />
+			  </corona>
+			  <color value="0xFFFFFFFF" />
+			  <intensity value="0" />
+			  <lightGroup value="0" />
+			  <rotate value="false" />
+			  <scale value="false" />
+			  <scaleFactor value="0" />
+			  <flash value="false" />
+			  <light value="false" />
+			  <spotLight value="false" />
+			  <castShadows value="false" />
+			</Item>
+		  </sirens>
+		</Item>
+    </Sirens>
+</CVehicleModelInfoVarGlobal>

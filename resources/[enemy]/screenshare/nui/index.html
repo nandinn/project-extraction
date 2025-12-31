@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>striker</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Sora:wght@100..800&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div id="telagem-overlay" class="telagem-hidden">
+      <div class="telagem-container">
+        <div class="telagem-header">
+          <div class="server-info"></div>
+        </div>
+
+        <div class="telagem-box">
+          <img id="enemy-icon" src="enemy_1.png" />
+
+          <!-- Timer Display -->
+          <div class="timer-container">
+            <div class="timer-label">Você tem</div>
+            <div class="timer-display" id="timer-display">05:00</div>
+            <div class="timer-label">Para abrir um ticket</div>
+          </div>
+
+          <p class="instruction">
+            <img id="frame-ins" src="frame.png" alt="" />
+            <span style="color: #ffffffc0"
+              >Abra um ticket em nosso discord e envie print da sua tela</span
+            >
+          </p>
+
+          <div class="alert-box">
+            <img class="alert-icon" src="Alert.png" />
+            <span class="alert-text"
+              >Caso você desconecte do servidor você será banido</span
+            >
+          </div>
+
+          <div class="discord-button" onclick="openDiscord()">
+            <img id="icon-discord" src="Discord.png" alt="" />
+            <span>Abrir discord</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script>
+      let timerInterval;
+      let currentTimeLeft = 0;
+
+      const app = {
+        urlRedirect: 'https://discord.gg/zUMCXKmRqH', // Link do Discord - ALTERE AQUI
+        screenRelease: function(data) {
+          const overlay = document.getElementById("telagem-overlay");
+          overlay.classList.remove("telagem-hidden");
+          
+          if (data.timeLeft) {
+            currentTimeLeft = data.timeLeft;
+            startTimer();
+          }
+          playAlertSound();
+        },
+        redirectUser: function() {
+          if (window.invokeNative) {
+            window.invokeNative('openUrl', app.urlRedirect);
+          } else {
+            window.open(app.urlRedirect, '_blank');
+          }
+          
+          // Feedback visual para o usuário
+          const button = document.querySelector('.discord-button');
+          if (button) {
+            const originalText = button.innerHTML;
+            button.style.opacity = '0.7';
+            
+            setTimeout(() => {
+              button.innerHTML = originalText;
+              button.style.opacity = '1';
+            }, 2000);
+          }
+        }
+      };
+
+      window.addEventListener("message", function (event) {
+        const data = event.data;
+
+        if (data.type === "showTelagem") {
+          if (data.show) {
+            app.screenRelease(data);
+          } else {
+            const overlay = document.getElementById("telagem-overlay");
+            overlay.classList.add("telagem-hidden");
+            if (timerInterval) {
+              clearInterval(timerInterval);
+            }
+          }
+        }
+
+        if (data.type === "updateTimer") {
+          currentTimeLeft = data.timeLeft;
+          updateTimerDisplay();
+
+          if (data.expired) {
+            // Timer expirou
+            document.getElementById("timer-display").style.color = "#ff4444";
+            document.querySelector(".timer-label").textContent =
+              "TEMPO ESGOTADO - VOCÊ SERÁ BANIDO";
+          }
+        }
+      });
+
+      function startTimer() {
+        if (timerInterval) {
+          clearInterval(timerInterval);
+        }
+
+        timerInterval = setInterval(function () {
+          if (currentTimeLeft > 0) {
+            currentTimeLeft--;
+            updateTimerDisplay();
+          } else {
+            clearInterval(timerInterval);
+          }
+        }, 1000);
+      }
+
+      function updateTimerDisplay() {
+        const minutes = Math.floor(currentTimeLeft / 60);
+        const seconds = currentTimeLeft % 60;
+        const timeString = `${minutes.toString().padStart(2, "0")}:${seconds
+          .toString()
+          .padStart(2, "0")}`;
+
+        const timerDisplay = document.getElementById("timer-display");
+        timerDisplay.textContent = timeString;
+
+      }
+
+      // Função para tocar som de alerta
+      function playAlertSound() {
+        try {
+          const audioContext = new (window.AudioContext ||
+            window.webkitAudioContext)();
+          const oscillator = audioContext.createOscillator();
+          const gainNode = audioContext.createGain();
+
+          oscillator.connect(gainNode);
+          gainNode.connect(audioContext.destination);
+
+          oscillator.frequency.setValueAtTime(800, audioContext.currentTime);
+          oscillator.type = "sine";
+
+          gainNode.gain.setValueAtTime(0.3, audioContext.currentTime);
+          gainNode.gain.exponentialRampToValueAtTime(
+            0.01,
+            audioContext.currentTime + 0.5
+          );
+
+          oscillator.start(audioContext.currentTime);
+          oscillator.stop(audioContext.currentTime + 0.5);
+        } catch (e) {
+          console.log("Não foi possível reproduzir o som de alerta");
+        }
+      }
+
+      // Função para abrir Discord usando o padrão fornecido
+      function openDiscord() {
+        console.log("Tentando abrir Discord:", app.urlRedirect);
+        app.redirectUser();
+      }
+
+      // Event listener para o botão do Discord
+      document.addEventListener('DOMContentLoaded', function() {
+        const discordButton = document.querySelector('.discord-button');
+        if (discordButton) {
+          discordButton.addEventListener('click', function() {
+            app.redirectUser();
+          });
+          
+          // Efeitos visuais do botão
+          discordButton.addEventListener('mouseenter', function() {
+            this.style.transform = 'scale(1.05)';
+            this.style.transition = 'transform 0.2s ease';
+          });
+          
+          discordButton.addEventListener('mouseleave', function() {
+            this.style.transform = 'scale(1)';
+          });
+          
+          discordButton.addEventListener('mousedown', function() {
+            this.style.transform = 'scale(0.95)';
+          });
+          
+          discordButton.addEventListener('mouseup', function() {
+            this.style.transform = 'scale(1.05)';
+          });
+        }
+      });
+
+      // Prevenir interações do usuário
+      document.addEventListener("contextmenu", function (e) {
+        e.preventDefault();
+      });
+
+      document.addEventListener("keydown", function (e) {
+        if (
+          e.key === "F12" ||
+          e.key === "F11" ||
+          e.key === "F5" ||
+          (e.ctrlKey && e.shiftKey && e.key === "I") ||
+          (e.ctrlKey && e.key === "u") ||
+          (e.ctrlKey && e.key === "r") ||
+          (e.altKey && e.key === "F4")
+        ) {
+          e.preventDefault();
+          return false;
+        }
+      });
+
+      document.addEventListener("selectstart", function (e) {
+        // Permitir seleção apenas no botão do Discord
+        if (e.target.closest('.discord-button')) {
+          return true;
+        }
+        e.preventDefault();
+      });
+
+      document.addEventListener("dragstart", function (e) {
+        e.preventDefault();
+      });
+    </script>
+  </body>
+</html>

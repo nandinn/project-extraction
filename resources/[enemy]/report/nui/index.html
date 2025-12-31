@@ -1,0 +1,569 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Report System - Professional</title>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Sora:wght@100..800&display=swap" rel="stylesheet">
+<style>
+    @import url('https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Sora:wght@100..800&display=swap');
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary-red: #dc2626;
+            --primary-red-dark: #b91c1c;
+            --primary-red-darker: #991b1b;
+            --secondary-red: #ef4444;
+            --accent-red: #fca5a5;
+            --danger-red: #dc2626;
+            --success-green: #059669;
+            --warning-orange: #d97706;
+
+            --background-primary: #0f0f0f;
+            --background-secondary: #1a1a1a;
+            --background-card: #1f1f1f;
+            --background-elevated: #262626;
+
+            --text-primary: #ffffff;
+            --text-secondary: #d1d5db;
+            --text-muted: #9ca3af;
+            --text-accent: #fca5a5;
+
+            --border-primary: #374151;
+            --border-focus: var(--primary-red);
+            --border-elevated: #4b5563;
+
+            --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+            --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+            --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+            --shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+            --shadow-red: 0 10px 30px rgba(220, 38, 38, 0.2);
+        }
+
+        body {
+            font-family: 'Sora', sans-serif;
+            background: linear-gradient(0deg, #000000be 6.35%, rgba(0, 0, 0, 0.00) 112.94%);
+            background-color: #000000b0;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+            color: var(--text-primary);
+            position: relative;
+        }
+
+        .report-container {
+            background: rgba(255, 255, 255, 0.02);
+            border: 1px solid rgba(255, 255, 255, 0.04);
+            border-radius: 20px;
+            padding: 28px 32px;
+            width: 100%;
+            max-width: 460px;
+            min-width: 320px;
+            position: relative;
+            overflow: hidden;
+            transition: all 0.3s ease;
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 24px;
+            padding-bottom: 16px;
+            position: relative;
+        }
+
+        .header-icon {
+            width: 40px;
+            height: 40px;
+            background: #ffffff0e;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 12px auto;
+        }
+
+        .header-icon svg {
+            width: 20px;
+            height: 20px;
+            color: white;
+        }
+
+        .header h2 {
+            color: var(--text-primary);
+            font-size: 22px;
+            font-weight: 700;
+            margin-bottom: 6px;
+            letter-spacing: -0.025em;
+            font-family: 'Sora', sans-serif;
+        }
+
+        .header p {
+            color: var(--text-secondary);
+            font-size: 14px;
+            font-weight: 400;
+            line-height: 1.4;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+            position: relative;
+        }
+
+        .form-label {
+            display: block;
+            color: #ffffff;
+            font-size: 12px;
+            font-weight: 600;
+            margin-bottom: 6px;
+            letter-spacing: 0.01em;
+            text-transform: uppercase;
+        }
+
+        .form-input {
+            width: 100%;
+            background: #0000000e;
+            border: 1.5px solid rgba(255, 255, 255, 0.04);
+            border-radius: 10px;
+            padding: 12px 16px;
+            color: var(--text-primary);
+            font-size: 14px;
+            font-weight: 400;
+            transition: all 0.2s ease;
+            outline: none;
+            font-family: 'Sora', sans-serif;
+        }
+
+        .form-input:focus {
+            background: #4949490e;
+        }
+
+        .form-input:hover {
+            background: #4949490e;
+        }
+
+        .form-input::placeholder {
+            font-weight: 400;
+        }
+
+        .form-textarea {
+            min-height: 90px;
+            resize: vertical;
+            font-family: 'Sora', sans-serif;
+            line-height: 1.5;
+        }
+
+        .submit-btn {
+            width: 100%;
+            background: #ffffff15;
+            border: none;
+            border-radius: 13px;
+            padding: 14px 20px;
+            color: var(--text-primary);
+            font-size: 14px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.2s ease;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            position: relative;
+            overflow: hidden;
+        }
+
+
+
+        .submit-btn:hover {
+            background: #ffffff21;
+        }
+
+        .submit-btn:hover::before {
+            left: 100%;
+        }
+
+        .submit-btn:active {
+            transform: translateY(0);
+        }
+
+        .submit-btn.success {
+            background: #ffffff15;
+        }
+
+        .submit-btn.loading {
+            background: #ffffff15;
+            cursor: not-allowed;
+        }
+
+        .submit-btn.loading::after {
+            content: '';
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            width: 18px;
+            height: 18px;
+            margin: -9px 0 0 -9px;
+            border: 2px solid transparent;
+            border-top-color: white;
+            border-radius: 50%;
+            animation: spin 1s linear infinite;
+        }
+
+        @keyframes spin {
+            to {
+                transform: rotate(360deg);
+            }
+        }
+
+        .error-message {
+            color: #ffffffb0;
+            font-size: 12px;
+            font-weight: 400;
+            margin-top: 6px;
+            display: none;
+            padding: 8px 12px;
+            background: rgba(255, 255, 255, 0.041);
+            border: 1px solid rgba(255, 255, 255, 0.034);
+            border-radius: 10px;
+        }
+
+        .error-message.show {
+            display: block;
+            animation: slideDown 0.3s ease;
+        }
+
+        @keyframes slideDown {
+            from {
+                opacity: 0;
+                transform: translateY(-10px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .success-message {
+            color: #ffffffb0;
+            font-size: 12px;
+            font-weight: 500;
+            text-align: center;
+            margin-top: 12px;
+            padding: 8px 12px;
+            background: rgba(255, 255, 255, 0.041);
+            border: 1px solid rgba(255, 255, 255, 0.034);
+            border-radius: 10px;
+            display: none;
+        }
+
+        .success-message.show {
+            display: block;
+            animation: slideDown 0.3s ease;
+        }
+
+        /* Professional focus states */
+
+        /* Mobile Responsiveness */
+        @media (max-width: 768px) {
+            body {
+                padding: 16px;
+            }
+
+            .report-container {
+                padding: 24px 28px;
+                max-width: 420px;
+            }
+
+            .header h2 {
+                font-size: 20px;
+            }
+
+            .header p {
+                font-size: 13px;
+            }
+
+            .severity-selector {
+                grid-template-columns: 1fr;
+                gap: 8px;
+            }
+
+            .severity-option {
+                padding: 14px 12px;
+                font-size: 11px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .report-container {
+                padding: 20px 24px;
+                margin: 0;
+                max-width: 380px;
+            }
+
+            .header h2 {
+                font-size: 18px;
+            }
+
+            .form-input {
+                padding: 10px 14px;
+                font-size: 13px;
+            }
+
+            .submit-btn {
+                padding: 12px 16px;
+                font-size: 13px;
+            }
+
+            .header-icon {
+                width: 36px;
+                height: 36px;
+                margin-bottom: 10px;
+            }
+
+            .header-icon svg {
+                width: 18px;
+                height: 18px;
+            }
+        }
+
+        /* Dark mode enhancements */
+        @media (prefers-color-scheme: dark) {
+            .report-container {
+                background: rgba(255, 255, 255, 0.02);
+                border: 1px solid rgba(255, 255, 255, 0.04);
+                border-radius: 20px;
+            }
+        }
+
+        /* Reduced motion */
+        @media (prefers-reduced-motion: reduce) {
+            * {
+                animation-duration: 0.01ms !important;
+                animation-iteration-count: 1 !important;
+                transition-duration: 0.01ms !important;
+            }
+        }
+</style>
+</head>
+<body>
+    
+    <div class="report-container">
+        <div class="header">
+            <div class="header-icon">
+<svg xmlns="http://www.w3.org/2000/svg" width="248" height="248" viewBox="0 0 248 248" fill="none">
+  <path d="M191.61 4.26781C193.766 1.78805 196.817 0.265861 200.094 0.0356803C203.371 -0.1945 206.606 0.886156 209.087 3.04022C225.116 16.9613 237.995 34.1408 246.866 53.4334C248.24 56.4227 248.371 59.8358 247.229 62.9216C246.088 66.0075 243.768 68.5134 240.78 69.888C237.792 71.2627 234.38 71.3935 231.296 70.2517C228.211 69.1099 225.706 66.7891 224.332 63.7997C216.942 47.7093 206.21 33.3791 192.85 21.7641C190.369 19.6091 188.845 16.5571 188.613 13.2788C188.38 10.0004 189.458 6.75141 191.61 4.26781Z" fill="white"/>
+  <path d="M38.9689 3.04023C41.4508 0.882876 44.6877 -0.199778 47.9675 0.0304397C51.2473 0.260657 54.3014 1.78489 56.4579 4.26783C58.6143 6.75076 59.6965 9.989 59.4664 13.2702C59.2363 16.5514 57.7127 19.6067 55.2308 21.7641C41.8705 33.3791 31.1379 47.7093 23.7482 63.7997C23.0876 65.3084 22.1332 66.6703 20.9407 67.806C19.7482 68.9416 18.3416 69.8282 16.8028 70.414C15.264 70.9997 13.624 71.273 11.9785 71.2176C10.3331 71.1623 8.7151 70.7796 7.2191 70.0919C5.7231 69.4041 4.37906 68.425 3.26546 67.2119C2.15185 65.9987 1.29099 64.5758 0.73315 63.0261C0.17531 61.4765 -0.068334 59.8311 0.016444 58.1862C0.101222 56.5413 0.512724 54.9298 1.22692 53.4458C10.085 34.1522 22.9514 16.9687 38.9689 3.04023Z" fill="white"/>
+  <path d="M151.749 210.8C162.47 210.8 168.135 223.498 160.983 231.483C156.337 236.684 150.645 240.845 144.28 243.691C137.914 246.537 131.019 248.006 124.047 248C117.074 248.006 110.18 246.537 103.814 243.691C97.4487 240.845 91.7564 236.684 87.1105 231.483C80.2686 223.845 85.1521 211.904 94.9688 210.887L96.3322 210.813L151.749 210.8Z" fill="white"/>
+  <path d="M124.047 0.00227049C140.879 0.00227049 155.108 11.1994 159.681 26.5504L160.252 28.6708L160.351 29.204C174.015 36.9155 185.658 47.7555 194.327 60.8361C202.997 73.9167 208.445 88.8658 210.227 104.459L210.574 108.018L210.81 111.601V147.945L211.07 149.632C212.767 158.768 217.821 166.938 225.237 172.534L227.307 173.985L229.315 175.213C239.974 181.251 236.256 197.111 224.642 198.326L223.204 198.4H24.8887C12.1469 198.4 7.69718 181.487 18.7781 175.213C23.5008 172.539 27.5814 168.863 30.7333 164.444C33.8852 160.025 36.032 154.969 37.0231 149.632L37.2834 147.859L37.2958 111.031C38.0515 94.8351 42.7639 79.0715 51.0203 65.1199C59.2768 51.1682 70.8256 39.4538 84.6561 31.002L87.73 29.1916L87.8539 28.6584C89.6072 21.2436 93.592 14.5453 99.2705 9.46756C104.949 4.38979 112.048 1.17697 119.609 0.262667L121.865 0.0518694L124.047 0.00227049Z" fill="white"/>
+  <path d="M191.61 4.26781C193.766 1.78805 196.817 0.265861 200.094 0.0356803C203.371 -0.1945 206.606 0.886156 209.087 3.04022C225.116 16.9613 237.995 34.1408 246.866 53.4334C248.24 56.4227 248.371 59.8358 247.229 62.9216C246.088 66.0075 243.768 68.5134 240.78 69.888C237.792 71.2627 234.38 71.3935 231.296 70.2517C228.211 69.1099 225.706 66.7891 224.332 63.7997C216.942 47.7093 206.21 33.3791 192.85 21.7641C190.369 19.6091 188.845 16.5571 188.613 13.2788C188.38 10.0004 189.458 6.75141 191.61 4.26781Z" stroke="black"/>
+  <path d="M38.9689 3.04023C41.4508 0.882876 44.6877 -0.199778 47.9675 0.0304397C51.2473 0.260657 54.3014 1.78489 56.4579 4.26783C58.6143 6.75076 59.6965 9.989 59.4664 13.2702C59.2363 16.5514 57.7127 19.6067 55.2308 21.7641C41.8705 33.3791 31.1379 47.7093 23.7482 63.7997C23.0876 65.3084 22.1332 66.6703 20.9407 67.806C19.7482 68.9416 18.3416 69.8282 16.8028 70.414C15.264 70.9997 13.624 71.273 11.9785 71.2176C10.3331 71.1623 8.7151 70.7796 7.2191 70.0919C5.7231 69.4041 4.37906 68.425 3.26546 67.2119C2.15185 65.9987 1.29099 64.5758 0.73315 63.0261C0.17531 61.4765 -0.068334 59.8311 0.016444 58.1862C0.101222 56.5413 0.512724 54.9298 1.22692 53.4458C10.085 34.1522 22.9514 16.9687 38.9689 3.04023Z" stroke="black"/>
+  <path d="M151.749 210.8C162.47 210.8 168.135 223.498 160.983 231.483C156.337 236.684 150.645 240.845 144.28 243.691C137.914 246.537 131.019 248.006 124.047 248C117.074 248.006 110.18 246.537 103.814 243.691C97.4487 240.845 91.7564 236.684 87.1105 231.483C80.2686 223.845 85.1521 211.904 94.9688 210.887L96.3322 210.813L151.749 210.8Z" stroke="black"/>
+  <path d="M124.047 0.00227049C140.879 0.00227049 155.108 11.1994 159.681 26.5504L160.252 28.6708L160.351 29.204C174.015 36.9155 185.658 47.7555 194.327 60.8361C202.997 73.9167 208.445 88.8658 210.227 104.459L210.574 108.018L210.81 111.601V147.945L211.07 149.632C212.767 158.768 217.821 166.938 225.237 172.534L227.307 173.985L229.315 175.213C239.974 181.251 236.256 197.111 224.642 198.326L223.204 198.4H24.8887C12.1469 198.4 7.69718 181.487 18.7781 175.213C23.5008 172.539 27.5814 168.863 30.7333 164.444C33.8852 160.025 36.032 154.969 37.0231 149.632L37.2834 147.859L37.2958 111.031C38.0515 94.8351 42.7639 79.0715 51.0203 65.1199C59.2768 51.1682 70.8256 39.4538 84.6561 31.002L87.73 29.1916L87.8539 28.6584C89.6072 21.2436 93.592 14.5453 99.2705 9.46756C104.949 4.38979 112.048 1.17697 119.609 0.262667L121.865 0.0518694L124.047 0.00227049Z" stroke="black"/>
+</svg>
+            </div>
+            <h2>Sistema de Denúncias</h2>
+            <p>Através deste painel você pode denúnciar players de forma anônima e segura.</p>
+        </div>
+
+        <form id="reportForm">
+            <div class="form-group">
+                <label class="form-label" for="playerId">ID do Jogador</label>
+                <input 
+                    type="text" 
+                    id="playerId" 
+                    class="form-input" 
+                    placeholder="Insira o ID do jogador a ser reportado"
+                    required
+                >
+                <div class="error-message" id="playerIdError">Por favor, insira um ID válido.</div>
+            </div>
+
+            <div class="form-group">
+                <label class="form-label" for="reason">Descrição Detalhada</label>
+                <textarea 
+                    id="reason" 
+                    class="form-input form-textarea" 
+                    placeholder="Descreva o motivo da denúncia"
+                    required
+                ></textarea>
+                <div class="error-message" id="reasonError">A descrição deve ter pelo menos 10 caracteres.</div>
+            </div>
+
+            <button type="submit" class="submit-btn" id="submitBtn">
+                Enviar Denúncia
+            </button>
+
+            <div class="success-message" id="successMessage">
+                Denúncia enviado com sucesso! Nossa equipe analisará o caso em breve.
+            </div>
+        </form>
+    </div>
+
+
+    <script>
+        // Initialize NUI hidden
+document.body.style.display = 'none';
+
+// Form elements
+const form = document.getElementById('reportForm');
+const submitBtn = document.getElementById('submitBtn');
+const successMessage = document.getElementById('successMessage');
+const inputs = document.querySelectorAll('.form-input');
+
+// Enhanced form validation
+const validators = {
+    playerId: (value) => value.length > 0 && /^[a-zA-Z0-9]+$/.test(value),
+    reason: (value) => value.length >= 10
+};
+
+const errorMessages = {
+    playerId: 'Por favor, insira um ID válido (apenas letras e números).',
+    reason: 'A descrição deve ter pelo menos 10 caracteres.'
+};
+
+// Show/hide error messages
+function showError(fieldId, message) {
+    const errorElement = document.getElementById(fieldId + 'Error');
+    errorElement.textContent = message;
+    errorElement.classList.add('show');
+}
+
+function hideError(fieldId) {
+    const errorElement = document.getElementById(fieldId + 'Error');
+    errorElement.classList.remove('show');
+}
+
+function hideAllErrors() {
+    ['playerId', 'reason'].forEach(hideError);
+}
+
+// Enhanced input interactions
+inputs.forEach(input => {
+    const formGroup = input.closest('.form-group');
+    
+    input.addEventListener('focus', () => {
+        formGroup.classList.add('focused');
+        hideError(input.id);
+    });
+    
+    input.addEventListener('blur', () => {
+        formGroup.classList.remove('focused');
+        if (input.value.trim()) {
+            formGroup.classList.add('has-content');
+        } else {
+            formGroup.classList.remove('has-content');
+        }
+    });
+
+    input.addEventListener('input', () => {
+        if (input.value.trim()) {
+            formGroup.classList.add('has-content');
+            hideError(input.id);
+        } else {
+            formGroup.classList.remove('has-content');
+        }
+    });
+});
+
+// Form submission with professional validation
+form.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    
+    hideAllErrors();
+    successMessage.classList.remove('show');
+
+    const playerId = document.getElementById('playerId').value.trim();
+    const reason = document.getElementById('reason').value.trim();
+    
+    let hasErrors = false;
+
+    // Validate fields
+    if (!validators.playerId(playerId)) {
+        showError('playerId', errorMessages.playerId);
+        hasErrors = true;
+    }
+
+    if (!validators.reason(reason)) {
+        showError('reason', errorMessages.reason);
+        hasErrors = true;
+    }
+
+    if (hasErrors) {
+        return;
+    }
+
+    // Show loading state
+    submitBtn.classList.add('loading');
+    submitBtn.textContent = '';
+
+    try {
+        // Send to FiveM
+        await fetch(`https://${GetParentResourceName()}/submitReport`, {
+            method: 'POST',
+            headers: {
+                'Content-Type': 'application/json',
+            },
+            body: JSON.stringify({
+                playerId: playerId,
+                reason: reason
+            })
+        });
+
+        // Success state
+        submitBtn.classList.remove('loading');
+        submitBtn.classList.add('success');
+        submitBtn.textContent = '✓ Enviado com Sucesso';
+        successMessage.classList.add('show');
+
+        // Reset form
+        setTimeout(() => {
+            form.reset();
+            submitBtn.classList.remove('success');
+            submitBtn.textContent = 'Enviar Report';
+            successMessage.classList.remove('show');
+            
+            // Remove has-content classes
+            document.querySelectorAll('.form-group').forEach(group => {
+                group.classList.remove('has-content', 'focused');
+            });
+        }, 3000);
+
+    } catch (error) {
+        // Error state
+        submitBtn.classList.remove('loading');
+        submitBtn.textContent = 'Erro - Tentar Novamente';
+        setTimeout(() => {
+            submitBtn.textContent = 'Enviar Report';
+        }, 2000);
+    }
+});
+
+// FiveM integration
+window.addEventListener('message', function(event) {
+    if (event.data.type === 'openReport') {
+        document.body.style.display = 'flex';
+    } else if (event.data.type === 'closeReport') {
+        document.body.style.display = 'none';
+    }
+});
+
+// Close with ESC
+document.addEventListener('keydown', function(event) {
+    if (event.key === 'Escape') {
+        fetch(`https://${GetParentResourceName()}/escape`, {
+            method: 'POST',
+            headers: {
+                'Content-Type': 'application/json',
+            },
+            body: JSON.stringify({})
+        });
+    }
+});
+    </script>
+</body>
+</html>

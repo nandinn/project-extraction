@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF - 8"?>
+
+<CWeaponModelInfo__InitDataList>
+	<InitDatas>
+<!--M4WHITEFIRE-->
+		<Item>
+			<modelName>whitefire_carbinemk2_mag1</modelName>
+			<txdName>whitefire_carbinemk2_mag1</txdName>
+			<ptfxAssetName>NULL</ptfxAssetName>
+			<lodDist value="50"/>
+		</Item>
+		<Item>
+			<modelName>whitefire_carbinemk2</modelName>
+			<txdName>whitefire_carbinemk2</txdName>
+			<ptfxAssetName>NULL</ptfxAssetName>
+			<lodDist value="50"/>
+		</Item>
+<!--APPISTOLWHITEFIRE-->
+		<Item>
+			<modelName>whitefire_appistol</modelName>
+			<txdName>whitefire_appistol</txdName>
+			<ptfxAssetName>NULL</ptfxAssetName>
+			<lodDist value="300"/>
+		</Item>
+		<Item>
+			<modelName>whitefire_appistol_mag1</modelName>
+			<txdName>whitefire_appistol_mag1</txdName>
+			<ptfxAssetName>NULL</ptfxAssetName>
+			<lodDist value="300"/>
+		</Item>
+<!--G3VERAO-->
+		<Item>
+			<modelName>g3verao</modelName>
+			<txdName>g3verao</txdName>
+			<ptfxAssetName>NULL</ptfxAssetName>
+			<lodDist value="500"/>
+		</Item>
+		<Item>
+			<modelName>w_ar_specialcarbine13_mag1</modelName>
+			<txdName>w_ar_specialcarbine13_mag1</txdName>
+			<ptfxAssetName>NULL</ptfxAssetName>
+			<lodDist value="500"/>
+		</Item>
+<!--VERAOMTAR-->		
+		<Item>
+			<modelName>mtarverao</modelName>
+			<txdName>mtarverao</txdName>
+			<ptfxAssetName>NULL</ptfxAssetName>
+			<lodDist value="500"/>
+		</Item>
+		<Item>
+			<modelName>w_sb_assaultsmg9_mag1</modelName>
+			<txdName>w_sb_assaultsmg9_mag1</txdName>
+			<ptfxAssetName>NULL</ptfxAssetName>
+			<lodDist value="500"/>
+		</Item>
+<!--TOXICMTAR-->			
+		<Item>
+			<modelName>w_sb_assaultsmg10</modelName>
+			<txdName>w_sb_assaultsmg10</txdName>
+			<ptfxAssetName>NULL</ptfxAssetName>
+			<lodDist value="500"/>
+		</Item>
+		<Item>
+			<modelName>w_sb_assaultsmg10_mag1</modelName>
+			<txdName>w_sb_assaultsmg10_mag1</txdName>
+			<ptfxAssetName>NULL</ptfxAssetName>
+			<lodDist value="500"/>
+		</Item>	
+<!--WHITEFIRESNIPER-->		
+		<Item>
+			<modelName>whitefire_sniper</modelName>
+			<txdName>whitefire_sniper</txdName>
+			<ptfxAssetName>NULL</ptfxAssetName>
+			<lodDist value="300"/>
+		</Item>
+		<Item>
+			<modelName>whitefire_sniper_mag1</modelName>
+			<txdName>whitefire_sniper_mag1</txdName>
+			<ptfxAssetName>NULL</ptfxAssetName>
+			<lodDist value="500"/>
+		</Item>
+		<Item>
+			<modelName>whitefire_sniper_supp_02</modelName>
+			<txdName>whitefire_sniper_supp_02</txdName>
+			<ptfxAssetName>NULL</ptfxAssetName>
+			<lodDist value="300"/>
+		</Item>
+		<Item>
+			<modelName>whitefire_sniper_scope</modelName>
+			<txdName>whitefire_sniper_scope</txdName>
+			<ptfxAssetName>NULL</ptfxAssetName>
+			<lodDist value="300"/>
+		</Item>
+	</InitDatas>
+</CWeaponModelInfo__InitDataList>

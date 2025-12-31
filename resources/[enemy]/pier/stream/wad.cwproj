@@ -1,0 +1,76 @@
+<CodeWalkerProject>
+  <Name>New CodeWalker Project</Name>
+  <Version value="1" />
+  <YmapFilenames>
+    <Item>hei_dt1_19_strm_0.ymap</Item>
+    <Item>hei_sm_20.ymap</Item>
+    <Item>hei_sm_20_strm_0.ymap</Item>
+    <Item>hei_sm_22.ymap</Item>
+    <Item>hei_sm_22_critical_0.ymap</Item>
+    <Item>hei_sm_22_long_0.ymap</Item>
+    <Item>hei_sm_22_strm_0.ymap</Item>
+    <Item>hei_sm_22_strm_1.ymap</Item>
+    <Item>hei_sm_22_strm_2.ymap</Item>
+    <Item>hei_sm_22_strm_3.ymap</Item>
+    <Item>hei_sm_22_strm_4.ymap</Item>
+    <Item>hei_sm_23.ymap</Item>
+    <Item>hei_sm_23_critical_0.ymap</Item>
+    <Item>hei_sm_23_long_0.ymap</Item>
+    <Item>hei_sm_23_strm_0.ymap</Item>
+    <Item>hei_sm_occl_00.ymap</Item>
+    <Item>hei_sm_occl_02.ymap</Item>
+    <Item>hei_sm_rd.ymap</Item>
+    <Item>hei_sm_rd_critical_1.ymap</Item>
+    <Item>hei_sm_rd_long_1.ymap</Item>
+    <Item>hei_sm_rd_strm_0.ymap</Item>
+    <Item>hei_sm_rd_strm_3.ymap</Item>
+    <Item>pks_barbearia_txt.ymap</Item>
+    <Item>vb_occl_01.ymap</Item>
+    <Item>vw_distlodlights_large000.ymap</Item>
+    <Item>vw_distlodlights_medium007.ymap</Item>
+    <Item>vw_distlodlights_medium010.ymap</Item>
+    <Item>vw_distlodlights_medium013.ymap</Item>
+    <Item>vw_distlodlights_medium031.ymap</Item>
+    <Item>vw_distlodlights_small018.ymap</Item>
+    <Item>vw_distlodlights_small024.ymap</Item>
+    <Item>vw_distlodlights_small054.ymap</Item>
+    <Item>vw_lodlights_large000.ymap</Item>
+    <Item>vw_lodlights_medium007.ymap</Item>
+    <Item>vw_lodlights_medium010.ymap</Item>
+    <Item>vw_lodlights_medium013.ymap</Item>
+    <Item>vw_lodlights_medium031.ymap</Item>
+    <Item>vw_lodlights_small018.ymap</Item>
+    <Item>vw_lodlights_small024.ymap</Item>
+    <Item>vw_lodlights_small054.ymap</Item>
+  </YmapFilenames>
+  <YtypFilenames>
+    <Item>pks_barbv.ytyp</Item>
+  </YtypFilenames>
+  <YbnFilenames>
+    <Item>hei_sm_22_0.ybn</Item>
+    <Item>hei_sm_22_1.ybn</Item>
+    <Item>hei_sm_22_2.ybn</Item>
+    <Item>hi@sm_23_0.ybn</Item>
+    <Item>hi@sm_rd_2.ybn</Item>
+    <Item>sm_23_0.ybn</Item>
+    <Item>sm_rd_4.ybn</Item>
+  </YbnFilenames>
+  <YndFilenames />
+  <YnvFilenames />
+  <TrainsFilenames />
+  <ScenarioFilenames />
+  <AudioRelFilenames />
+  <YdrFilenames>
+    <Item>pks_barbearia_txt.ydr</Item>
+    <Item>pks_roupas_txt.ydr</Item>
+    <Item>sm_22_build_01.ydr</Item>
+    <Item>sm_22_oot_alpha_n.ydr</Item>
+    <Item>sm_22_piersurf_3.ydr</Item>
+    <Item>topkill_totem.ydr</Item>
+    <Item>toprank_totem.ydr</Item>
+    <Item>totem_pks_pier.ydr</Item>
+  </YdrFilenames>
+  <YddFilenames />
+  <YftFilenames />
+  <YtdFilenames />
+</CodeWalkerProject>

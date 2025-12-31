@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Identidade</title>
+  <style>
+    @import url("https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap");
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html, body {
+      background: transparent !important;
+      pointer-events: none;
+      overflow: hidden;
+      font-family: 'Inter', sans-serif;
+    }
+
+    body {
+      height: 100vh;
+      width: 100vw;
+    }
+
+    main {
+      pointer-events: auto;
+      display: none;
+      position: fixed;
+      right: 20px;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 260px;
+      height: auto;
+      background: rgba(30, 30, 30, 0.85);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      border-radius: 16px;
+      padding: 16px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+      opacity: 0;
+      transition: opacity 0.3s ease, transform 0.3s ease;
+      overflow-y: auto;
+    }
+
+    main.show {
+      opacity: 1;
+      transform: translateY(-50%) translateX(0);
+    }
+
+    main.hide {
+      opacity: 0;
+      transform: translateY(-50%) translateX(200px);
+    }
+
+    @keyframes slideIn {
+      from {opacity: 0; transform: translateY(-50%) translateX(200px);}
+      to {opacity: 1; transform: translateY(-50%) translateX(0);}
+    }
+
+    header {
+      margin-bottom: 10px;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 14px;
+      font-weight: 600;
+      color: #fff;
+    }
+
+    header h2 {
+      font-size: 10px;
+      font-weight: 400;
+      color: rgba(255,255,255,0.6);
+    }
+
+    .content {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .info-item {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 6px 10px;
+      background: rgba(255,255,255,0.05);
+      border: 1px solid rgba(255,255,255,0.08);
+      border-radius: 8px;
+    }
+
+    .info-label {
+      font-size: 10px;
+      font-weight: 500;
+      color: rgba(255,255,255,0.7);
+      text-transform: uppercase;
+    }
+
+    .info-value {
+      font-size: 12px;
+      font-weight: 600;
+      color: #fff;
+    }
+
+    .info-value.highlight {
+      color: #ff3b3b;
+    }
+  </style>
+</head>
+<body>
+
+  <main></main>
+
+  <script src="https://code.jquery.com/jquery-3.7.0.js" crossorigin="anonymous"></script>
+  <script>
+    function setInfo(data) {
+      const additionalItems = [];
+      
+      if (data.job) {
+        additionalItems.push(`
+          <div class="info-item">
+            <p class="info-label">Gang</p>
+            <p class="info-value">${data.job}</p>
+          </div>
+        `);
+      }
+      
+      if (data.staff) {
+        additionalItems.push(`
+          <div class="info-item">
+            <p class="info-label">Admin</p>
+            <p class="info-value highlight">${data.staff}</p>
+          </div>
+        `);
+      }
+      
+      if (data.vip) {
+        additionalItems.push(`
+          <div class="info-item">
+            <p class="info-label">VIP</p>
+            <p class="info-value highlight">${data.vip}</p>
+          </div>
+        `);
+      }
+
+      $("main").html(`
+        <header>
+          <h1>Identidade</h1>
+          <h2>Dados do personagem</h2>
+        </header>
+        <div class="content">
+          <div class="info-item">
+            <p class="info-label">Nome</p>
+            <p class="info-value">${data.name || 'N/A'}</p>
+          </div>
+          <div class="info-item">
+            <p class="info-label">ID</p>
+            <p class="info-value">${data.id || 'N/A'}</p>
+          </div>
+          <div class="info-item">
+            <p class="info-label">Kills</p>
+            <p class="info-value">${data.kills || '0'}</p>
+          </div>
+          ${additionalItems.join('')}
+        </div>
+      `);
+    }
+
+    let isVisible = false;
+
+    function toggleUI() {
+      if (isVisible) hideUI(); else showUI();
+    }
+
+    function showUI(data = null) {
+      const playerData = data || {
+        name: "Kotim Enemy",
+        id: "1",
+        kills: "27",
+        job: "enemy",
+        staff: null,
+        vip: "Premium"
+      };
+
+      setInfo(playerData);
+      
+      // Mostra o elemento e adiciona a classe de animação
+      $("main").css("display", "block");
+      setTimeout(() => {
+        $("main").addClass("show").removeClass("hide");
+      }, 10); // pequeno delay para garantir que o display seja aplicado primeiro
+      
+      isVisible = true;
+    }
+
+    function hideUI() {
+      // Adiciona classe de saída e espera a animação terminar
+      $("main").addClass("hide").removeClass("show");
+      
+      // Aguarda a animação terminar antes de esconder
+      setTimeout(() => {
+        $("main").css("display", "none");
+        isVisible = false;
+      }, 300); // 300ms = duração da transição
+    }
+
+    document.addEventListener('keydown', function(event) {
+      if (event.key === 'F11' || event.keyCode === 122) {
+        event.preventDefault();
+        toggleUI();
+      }
+      if (event.key === 'Escape' && isVisible) {
+        hideUI();
+        if (typeof GetParentResourceName !== 'undefined') {
+          $.post(`https://${GetParentResourceName()}/closeNUI`, {});
+        }
+      }
+    });
+
+    window.addEventListener("message", function(event) {
+      const data = event.data;
+      switch(data.action) {
+        case "show": showUI(data); break;
+        case "hide": hideUI(); break;
+        case "toggle": toggleUI(); break;
+        case "updateData": if (isVisible) setInfo(data); break;
+      }
+    });
+
+    // Para teste - remova em produção
+    // showUI();
+  </script>
+</body>
+</html>

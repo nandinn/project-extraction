@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>first-studio</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&family=Sora:wght@100..800&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body oncopy="return false" oncut="return false">
+    <div id="radio-container" class="panel active">
+      <div id="radio-panel">
+        <div id="frequency-container">
+          <div class="align-icon">
+            <img class="enemy-icon" src="images/enemy-logo.png" />
+            <input
+              type="number"
+              name=""
+              id="frequency-input"
+              placeholder="Digite a frequencia que deseja entrar"
+            />
+          </div>
+          <div id="buttons">
+            <div id="connect">
+              <img id="connect-icon" src="images/connect-icon.svg" />
+              <p id="connect-text">Conectar</p>
+            </div>
+
+            <div id="disconnect">
+              <img id="disconnect-icon" src="images/disconnect-icon.svg" />
+              <p id="disconnect-text">Desconectar</p>
+            </div>
+          </div>
+        </div>
+
+        <div id="private-radio-button">
+          <img class="private-radio-icon" src="images/private-radio-icon.svg" />
+          <p class="private-radio-text">Criar uma rádio privada</p>
+        </div>
+      </div>
+    </div>
+
+    <div id="modal-container" class="panel">
+      <div id="modal">
+        <div id="modal-panel">
+          <div class="align-icon">
+            <img class="enemy-icon" src="images/enemy-logo.png" />
+            <input
+              type="number"
+              name=""
+              id="private-radio-input"
+              placeholder="Digite a numeração da rádio privada"
+            />
+          </div>
+          <div id="create-radio">
+            <img
+              class="private-radio-icon"
+              src="images/private-radio-icon.svg"
+            />
+            <p class="private-radio-text">Criar rádio privada</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+
+  <script src="script.js"></script>
+  <script>
+    document.oncontextmenu = new Function("return false;");
+  </script>
+</html>

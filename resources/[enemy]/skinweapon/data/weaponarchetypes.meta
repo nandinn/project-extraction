@@ -1,0 +1,1392 @@
+<?xml version="1.0" encoding="UTF - 8"?>
+
+<CWeaponModelInfo__InitDataList>
+	<InitDatas>
+		<!--ATTACHS
+		FAKE-->
+		<Item>
+			<modelName>w_at_fake</modelName>
+			<txdName>w_at_fake</txdName>
+			<ptfxAssetName>NULL</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<!-- BRICK -->
+		<Item>
+			<modelName>w_ex_brick</modelName>
+			<txdName>w_ex_brick</txdName>
+			<ptfxAssetName>NULL</ptfxAssetName>
+			<lodDist value="100" />
+		</Item>
+		<!-- COLTXM177 -->
+		<Item>
+			<modelName>w_ar_coltxm177_supp</modelName>
+			<txdName>w_ar_coltxm177_supp</txdName>
+			<ptfxAssetName>
+				NULL</ptfxAssetName>
+			<lodDist value="300" />
+		</Item>
+		<Item>
+			<modelName>w_ar_coltxm177_mag1</modelName>
+			<txdName>w_ar_coltxm177_mag1</txdName>
+			<ptfxAssetName>
+				NULL</ptfxAssetName>
+			<lodDist value="500" />
+		</Item>
+		<Item>
+			<modelName>w_ar_coltxm177</modelName>
+			<txdName>w_ar_coltxm177</txdName>
+			<ptfxAssetName>
+				NULL</ptfxAssetName>
+			<lodDist value="500" />
+		</Item>
+		<!-- KARAMBIT -->
+		<Item>
+			<modelName>w_me_karambit</modelName>
+			<txdName>w_me_karambit</txdName>
+			<ptfxAssetName>
+				NULL</ptfxAssetName>
+			<lodDist value="100" />
+		</Item>
+		<!-- KATANA -->
+		<Item>
+			<modelName>w_me_katana</modelName>
+			<txdName>w_me_katana</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="100" />
+		</Item>
+		<!-- NAILGUN -->
+		<Item>
+			<modelName>w_sb_nailgun</modelName>
+			<txdName>w_sb_nailgun</txdName>
+			<ptfxAssetName>NULL</ptfxAssetName>
+			<lodDist value="100" />
+		</Item>
+		<!-- SHOES -->
+		<Item>
+			<modelName>w_ex_shoes</modelName>
+			<txdName>w_ex_shoes</txdName>
+			<ptfxAssetName>NULL</ptfxAssetName>
+			<lodDist value="100" />
+		</Item>
+		<!--PISTOLMK2-->
+		<Item>
+			<modelName>w_pi_pistolmk2_aa</modelName>
+			<txdName>w_pi_pistolmk2_aa</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_pi_pistolmk2_ai</modelName>
+			<txdName>w_pi_pistolmk2_ai</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_pi_pistolmk2_lego</modelName>
+			<txdName>w_pi_pistolmk2_lego</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_pi_pistolmk2_lego_mag1</modelName>
+			<txdName>w_pi_pistolmk2_lego_mag1</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_pi_pistolmk2_piu</modelName>
+			<txdName>w_pi_pistolmk2_piu</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_pi_pistolmk2_piu_mag1</modelName>
+			<txdName>w_pi_pistolmk2_piu_mag1</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_pi_pistolmk2_boom</modelName>
+			<txdName>w_pi_pistolmk2_boom</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_pi_pistolmk2_am</modelName>
+			<txdName>w_pi_pistolmk2_am</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_pi_pistolmk2_nerf</modelName>
+			<txdName>w_pi_pistolmk2_nerf</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_pi_pistolmk2_nerf_mag1</modelName>
+			<txdName>w_pi_pistolmk2_nerf_mag1</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_pi_pistolmk2_nerf_mag2</modelName>
+			<txdName>w_pi_pistolmk2_nerf_mag2</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_pi_pistolmk2_ao</modelName>
+			<txdName>w_pi_pistolmk2_ao</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_pi_pistolmk2_ap</modelName>
+			<txdName>w_pi_pistolmk2_ap</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_pi_pistolmk2_ar</modelName>
+			<txdName>w_pi_pistolmk2_ar</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_pi_pistolmk2_nv</modelName>
+			<txdName>w_pi_pistolmk2_nv</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_pi_pistolmk2_at</modelName>
+			<txdName>w_pi_pistolmk2_at</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_pi_pistolmk2_aj</modelName>
+			<txdName>w_pi_pistolmk2_aj</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_pi_pistolmk2_barbie</modelName>
+			<txdName>w_pi_pistolmk2_barbie</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<!--COMBATPISTOL-->
+		<Item>
+			<modelName>w_pi_glock_skin</modelName>
+			<txdName>w_pi_glock_skin</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_pi_glock_skin2</modelName>
+			<txdName>w_pi_glock_skin2</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_pi_glock_skin3</modelName>
+			<txdName>w_pi_glock_skin3</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_pi_combatpistol_bt</modelName>
+			<txdName>w_pi_combatpistol_bt</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_pi_combatpistol_bw</modelName>
+			<txdName>w_pi_combatpistol_bw</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_pi_combatpistol_ch</modelName>
+			<txdName>w_pi_combatpistol_ch</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_pi_combatpistol_ci</modelName>
+			<txdName>w_pi_combatpistol_ci</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<!--PISTOL50-->
+		<Item>
+			<modelName>w_pi_desert_skin</modelName>
+			<txdName>w_pi_desert_skin</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<!--ASSAULTRIFLE-->
+		<Item>
+			<modelName>w_ar_ak47_skin</modelName>
+			<txdName>w_ar_ak47_skin</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_ar_assaultrifle_mark</modelName>
+			<txdName>w_ar_assaultrifle_mark</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_ar_assaultrifle_toe</modelName>
+			<txdName>w_ar_assaultrifle_toe</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_ar_assaultrifle_wh</modelName>
+			<txdName>w_ar_assaultrifle_wh</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_ar_assaultrifle_w</modelName>
+			<txdName>w_ar_assaultrifle_w</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_ar_assaultrifle_whiteb</modelName>
+			<txdName>w_ar_assaultrifle_whiteb</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_ar_assaultrifle_cpaten</modelName>
+			<txdName>w_ar_assaultrifle_cpaten</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_ar_assaultrifle_ye</modelName>
+			<txdName>w_ar_assaultrifle_ye</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_ar_assaultrifle_ah</modelName>
+			<txdName>w_ar_assaultrifle_ah</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<!--ASSAULTRIFLE
+		MK2-->
+		<Item>
+			<modelName>w_ar_assaultrifle_aa</modelName>
+			<txdName>w_ar_assaultrifle_aa</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_ar_assaultrifle_ab</modelName>
+			<txdName>w_ar_assaultrifle_ab</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_ar_assaultrifle_ac</modelName>
+			<txdName>w_ar_assaultrifle_ac</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_ar_assaultrifle_ae</modelName>
+			<txdName>w_ar_assaultrifle_ae</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_ar_assaultrifle_ag</modelName>
+			<txdName>w_ar_assaultrifle_ag</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_ar_assaultrifle_ai</modelName>
+			<txdName>w_ar_assaultrifle_ai</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_ar_assaultrifle_ak</modelName>
+			<txdName>w_ar_assaultrifle_ak</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_ar_assaultrifle_al</modelName>
+			<txdName>w_ar_assaultrifle_al</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_ar_assaultrifle_am</modelName>
+			<txdName>w_ar_assaultrifle_am</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_ar_assaultrifle_an</modelName>
+			<txdName>w_ar_assaultrifle_an</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_ar_assaultrifle_aq</modelName>
+			<txdName>w_ar_assaultrifle_aq</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<!--CARBINERIFLE-->
+		<Item>
+			<modelName>w_ar_m4a4_ad</modelName>
+			<txdName>w_ar_m4a4_ad</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_ar_carbinerifle_gel</modelName>
+			<txdName>w_ar_carbinerifle_gel</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_ar_m4a4_al</modelName>
+			<txdName>w_ar_m4a4_al</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_ar_m4a4_asiimov</modelName>
+			<txdName>w_ar_m4a4_asiimov</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_ar_m4a4_ar</modelName>
+			<txdName>w_ar_m4a4_ar</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_ar_m4a4_as</modelName>
+			<txdName>w_ar_m4a4_as</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_ar_carbinerifle_colt</modelName>
+			<txdName>w_ar_carbinerifle_colt</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_ar_carbinerifle_sngr</modelName>
+			<txdName>w_ar_carbinerifle_sngr</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_ar_carbinerifle_sngr_mag1</modelName>
+			<txdName>w_ar_carbinerifle_sngr_mag1</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_ar_carbinerifle_ninja</modelName>
+			<txdName>w_ar_carbinerifle_ninja</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_ar_carbinerifle_ninja_mag1</modelName>
+			<txdName>w_ar_carbinerifle_ninja_mag1</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_at_scope_medium_colt</modelName>
+			<txdName>w_at_scope_medium_colt</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_ar_m4a4_dking</modelName>
+			<txdName>w_ar_m4a4_dking</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_ar_m4a4_howl</modelName>
+			<txdName>w_ar_m4a4_howl</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_ar_m4a4_griffin</modelName>
+			<txdName>w_ar_m4a4_griffin</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_ar_m4a4_hunter</modelName>
+			<txdName>w_ar_m4a4_hunter</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_ar_carbinerifle_w</modelName>
+			<txdName>w_ar_carbinerifle_w</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<!--CARBINERIFLE
+		MK2-->
+		<Item>
+			<modelName>w_ar_m4a4_aj</modelName>
+			<txdName>w_ar_m4a4_aj</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_ar_carbinerifle_bl</modelName>
+			<txdName>w_ar_carbinerifle_bl</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_ar_carbinerifle_gel</modelName>
+			<txdName>w_ar_carbinerifle_gel</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<!--SPECIALCARBINE-->
+		<Item>
+			<modelName>w_ar_specialcarbine_bb</modelName>
+			<txdName>w_ar_specialcarbine_bb</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_ar_specialcarbine_yang</modelName>
+			<txdName>w_ar_specialcarbine_yang</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_ar_pl_g3ps_teste</modelName>
+			<txdName>w_ar_pl_g3ps_teste</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_ar_pl_g3_sombra</modelName>
+			<txdName>w_ar_pl_g3_sombra</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_ar_pl_g3_sombra_mag1</modelName>
+			<txdName>w_ar_pl_g3_sombra_mag1</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_ar_pl_g3_sombra_mag2</modelName>
+			<txdName>w_ar_pl_g3_sombra_mag2</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_ar_pl_g3_neon</modelName>
+			<txdName>w_ar_pl_g3_neon</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_ar_pl_g3_neon_mag1</modelName>
+			<txdName>w_ar_pl_g3_neon_mag1</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_ar_pl_g3_papelao</modelName>
+			<txdName>w_ar_pl_g3_papelao</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_ar_pl_g3_papelao_mag1</modelName>
+			<txdName>w_ar_pl_g3_papelao_mag1</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_ar_pl_g3_gih_toxic</modelName>
+			<txdName>w_ar_pl_g3_gih_toxic</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_ar_pl_g3_gih_toxic_mag1</modelName>
+			<txdName>w_ar_pl_g3_gih_toxic_mag1</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_ar_specialcarbine_blue</modelName>
+			<txdName>w_ar_specialcarbine_blue</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_ar_specialcarbine_ca</modelName>
+			<txdName>w_ar_specialcarbine_ca</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_ar_specialcarbine_pb</modelName>
+			<txdName>w_ar_specialcarbine_pb</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_ar_specialcarbine_rae</modelName>
+			<txdName>w_ar_specialcarbine_rae</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_ar_specialcarbine_sub</modelName>
+			<txdName>w_ar_specialcarbine_sub</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_ar_specialcarbine_sub_mag</modelName>
+			<txdName>w_ar_specialcarbine_sub_mag</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_sb_assaultsmg_gelo</modelName>
+			<txdName>w_sb_assaultsmg_gelo</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_sb_assaultsmg_gelo_mag1</modelName>
+			<txdName>w_sb_assaultsmg_gelo_mag1</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_sb_assaultsmg_ninja</modelName>
+			<txdName>w_sb_assaultsmg_ninja</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_sb_assaultsmg_ninja_mag1</modelName>
+			<txdName>w_sb_assaultsmg_ninja_mag1</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_sb_assaultsmg_ninja_mag2</modelName>
+			<txdName>w_sb_assaultsmg_ninja_mag2</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_sb_pl_smg_verao_puddin</modelName>
+			<txdName>w_sb_pl_smg_verao_puddin</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_sb_pl_smg_verao_puddin_mag1</modelName>
+			<txdName>w_sb_pl_smg_verao_puddin_mag1</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_sb_assaultsmg_toc</modelName>
+			<txdName>w_sb_assaultsmg_toc</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_sb_assaultsmg_toc_mag1</modelName>
+			<txdName>w_sb_assaultsmg_toc_mag1</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_sb_assaultsmg_toc_mag2</modelName>
+			<txdName>w_sb_assaultsmg_toc_mag2</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_ar_specialcarbine_sng</modelName>
+			<txdName>w_ar_specialcarbine_sng</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_ar_specialcarbine_sng_mag</modelName>
+			<txdName>w_ar_specialcarbine_sng_mag</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_pi_appistol_rajada</modelName>
+			<txdName>w_pi_appistol_rajada</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_pi_appistol_rajada_mag1</modelName>
+			<txdName>w_pi_appistol_rajada_mag1</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_pi_appistol_rajada_mag2</modelName>
+			<txdName>w_pi_appistol_rajada_mag2</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_pi_pl_glock_fade</modelName>
+			<txdName>w_pi_pl_glock_fade</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_pi_pl_glock_fade</modelName>
+			<txdName>w_pi_pl_glock_fade</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_pi_pl_glock_fade</modelName>
+			<txdName>w_pi_pl_glock_fade</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_pi_pl_glock_fade_mag1</modelName>
+			<txdName>w_pi_pl_glock_fade_mag1</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_pi_glock_rajada_anime</modelName>
+			<txdName>w_pi_glock_rajada_anime</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_pi_glock_rajada_anime_mag1</modelName>
+			<txdName>w_pi_glock_rajada_anime_mag1</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_pi_pl_pistol_mk2_sakura</modelName>
+			<txdName>w_pi_pl_pistol_mk2_sakura</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_pi_pl_pistol_mk2_sakura_mag1</modelName>
+			<txdName>w_pi_pl_pistol_mk2_sakura_mag1</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_pi_pl_pistol_mk2_sakura_mag2</modelName>
+			<txdName>w_pi_pl_pistol_mk2_sakura_mag2</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_pi_pl_pato</modelName>
+			<txdName>w_pi_pl_pato</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_pi_pl_pato_mag1</modelName>
+			<txdName>w_pi_pl_pato_mag1</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_pi_glock_game_auto</modelName>
+			<txdName>w_pi_glock_game_auto</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_pi_glock_game_auto_mag1</modelName>
+			<txdName>w_pi_glock_game_auto_mag1</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_pi_glock_game_auto_mag2</modelName>
+			<txdName>w_pi_glock_game_auto_mag2</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_pi_appistol_among</modelName>
+			<txdName>w_pi_appistol_among</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_pi_appistol_beartrap</modelName>
+			<txdName>w_pi_appistol_beartrap</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_pi_appistol_beartrap_mag1</modelName>
+			<txdName>w_pi_appistol_beartrap_mag1</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_pi_appistol_beartrap_mag2</modelName>
+			<txdName>w_pi_appistol_beartrap_mag2</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_pi_appistol_new</modelName>
+			<txdName>w_pi_appistol_new</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_pi_appistol_new_mag2</modelName>
+			<txdName>w_pi_appistol_new_mag2</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_ar_specialcarbine_anci</modelName>
+			<txdName>w_ar_specialcarbine_anci</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_ar_specialcarbine_anci_mag</modelName>
+			<txdName>w_ar_specialcarbine_anci_mag</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_ar_specialcarbine_prada</modelName>
+			<txdName>w_ar_specialcarbine_prada</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_ar_specialcarbine_prada_mag1</modelName>
+			<txdName>w_ar_specialcarbine_prada_mag1</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_ar_specialcarbine_prada_mag2</modelName>
+			<txdName>w_ar_specialcarbine_prada_mag2</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_ar_specialcarbine_brin</modelName>
+			<txdName>w_ar_specialcarbine_brin</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_ar_specialcarbine_brin_mag</modelName>
+			<txdName>w_ar_specialcarbine_brin_mag</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<!--SPECIALCARBINE
+		MK2-->
+		<Item>
+			<modelName>weapon_esqueleto</modelName>
+			<txdName>weapon_esqueleto</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>weapon_esqueleto_mag1</modelName>
+			<txdName>weapon_esqueleto_mag1</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_ar_specialcarbinemk2_gp</modelName>
+			<txdName>w_ar_specialcarbinemk2_gp</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_ar_specialcarbinemk2_gp_mag</modelName>
+			<txdName>w_ar_specialcarbinemk2_gp_mag</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_ar_pl_g3_toxic_white</modelName>
+			<txdName>w_ar_pl_g3_toxic_white</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_ar_pl_g3_toxic_white_mag1</modelName>
+			<txdName>w_ar_pl_g3_toxic_white_mag1</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_ar_specialcarbinemk2_oni</modelName>
+			<txdName>w_ar_specialcarbinemk2_oni</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_ar_specialcarbinemk2_oni_mag</modelName>
+			<txdName>w_ar_specialcarbinemk2_oni_mag</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_ar_specialcarbinemk2_black</modelName>
+			<txdName>w_ar_specialcarbinemk2_black</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_ar_specialcarbinemk2_black_mag1</modelName>
+			<txdName>w_ar_specialcarbinemk2_black_mag1</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_ar_specialcarbinemk2_black_mag2</modelName>
+			<txdName>w_ar_specialcarbinemk2_black_mag2</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_ar_specialcarbinemk2_carbono</modelName>
+			<txdName>w_ar_specialcarbinemk2_carbono</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_ar_specialcarbinemk2_carbono_mag1</modelName>
+			<txdName>w_ar_specialcarbinemk2_carbono_mag1</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_ar_specialcarbinemk2_brinquedo</modelName>
+			<txdName>w_ar_specialcarbinemk2_brinquedo</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_ar_specialcarbinemk2_brinquedo_mag1</modelName>
+			<txdName>w_ar_specialcarbinemk2_brinquedo_mag1</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_ar_specialcarbinemk2_brinquedo_mag2</modelName>
+			<txdName>w_ar_specialcarbinemk2_brinquedo_mag2</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_ar_specialcarbinemk2_ag</modelName>
+			<txdName>w_ar_specialcarbinemk2_ag</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_ar_specialcarbinemk2_ag_mag1</modelName>
+			<txdName>w_ar_specialcarbinemk2_ag_mag1</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_ar_pl_g3_anime</modelName>
+			<txdName>w_ar_pl_g3_anime</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_ar_pl_g3_anime_mag1</modelName>
+			<txdName>w_ar_pl_g3_anime_mag1</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_ar_specialcarbinemk2_bling</modelName>
+			<txdName>w_ar_specialcarbinemk2_bling</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_ar_specialcarbinemk2_bling_mag1</modelName>
+			<txdName>w_ar_specialcarbinemk2_bling_mag1</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_ar_specialcarbinemk2_x</modelName>
+			<txdName>w_ar_specialcarbinemk2_x</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_ar_specialcarbinemk2_x_mag1</modelName>
+			<txdName>w_ar_specialcarbinemk2_x_mag1</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_ar_specialcarbinemk2_pb</modelName>
+			<txdName>w_ar_specialcarbinemk2_pb</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_ar_specialcarbinemk2_pb_mag1</modelName>
+			<txdName>w_ar_specialcarbinemk2_pb_mag1</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_ar_specialcarbinemk2_sonic</modelName>
+			<txdName>w_ar_specialcarbinemk2_sonic</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_ar_specialcarbinemk2_sonic_mag1</modelName>
+			<txdName>w_ar_specialcarbinemk2_sonic_mag1</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_ar_specialcarbinemk2_sonic_mag2</modelName>
+			<txdName>w_ar_specialcarbinemk2_sonic_mag2</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_ar_specialcarbinemk2_paintball</modelName>
+			<txdName>w_ar_specialcarbinemk2_paintball</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_ar_specialcarbinemk2_paintball_mag1</modelName>
+			<txdName>w_ar_specialcarbinemk2_paintball_mag1</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_ar_specialcarbinemk2_natal</modelName>
+			<txdName>w_ar_specialcarbinemk2_natal</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_ar_specialcarbinemk2_natal_mag1</modelName>
+			<txdName>w_ar_specialcarbinemk2_natal_mag1</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_ar_specialcarbinemk2_natal_mag2</modelName>
+			<txdName>w_ar_specialcarbinemk2_natal_mag2</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_ar_pl_g3ps_teste</modelName>
+			<txdName>w_ar_pl_g3ps_teste</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_ar_pl_g3ps_teste_mag1</modelName>
+			<txdName>w_ar_pl_g3ps_teste_mag1</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_ar_specialcarbinemk2_ag_mag2</modelName>
+			<txdName>w_ar_specialcarbinemk2_ag_mag2</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_ar_specialcarbinemk2_bob</modelName>
+			<txdName>w_ar_specialcarbinemk2_bob</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_ar_specialcarbinemk2_bob_mag1</modelName>
+			<txdName>w_ar_specialcarbinemk2_bob_mag1</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_ar_specialcarbinemk2_bob_mag2</modelName>
+			<txdName>w_ar_specialcarbinemk2_bob_mag2</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_ar_specialcarbinemk2_metro</modelName>
+			<txdName>w_ar_specialcarbinemk2_metro</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_ar_specialcarbinemk2_metro_mag1</modelName>
+			<txdName>w_ar_specialcarbinemk2_metro_mag1</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_ar_specialcarbinemk2_branca</modelName>
+			<txdName>w_ar_specialcarbinemk2_branca</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_ar_specialcarbinemk2_branca_mag1</modelName>
+			<txdName>w_ar_specialcarbinemk2_branca_mag1</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_ar_specialcarbinemk2_branca_mag2</modelName>
+			<txdName>w_ar_specialcarbinemk2_branca_mag2</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_ar_specialcarbinemk2_vl</modelName>
+			<txdName>w_ar_specialcarbinemk2_vl</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_ar_specialcarbinemk2_vl_mag1</modelName>
+			<txdName>w_ar_specialcarbinemk2_vl_mag1</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_ar_specialcarbinemk2_ump</modelName>
+			<txdName>w_ar_specialcarbinemk2_ump</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_ar_specialcarbinemk2_ump_mag2</modelName>
+			<txdName>w_ar_specialcarbinemk2_ump_mag2</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_ar_specialcarbinemk2_esq</modelName>
+			<txdName>w_ar_specialcarbinemk2_esq</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_ar_specialcarbinemk2_esq_mag1</modelName>
+			<txdName>w_ar_specialcarbinemk2_esq_mag1</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_ar_specialcarbine_lego</modelName>
+			<txdName>w_ar_specialcarbine_lego</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_ar_specialcarbine_lego_mag1</modelName>
+			<txdName>w_ar_specialcarbine_lego_mag1</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_ar_specialcarbinemk2_kn</modelName>
+			<txdName>w_ar_specialcarbinemk2_kn</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_ar_specialcarbinemk2_kn_mag1</modelName>
+			<txdName>w_ar_specialcarbinemk2_kn_mag1</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_ar_specialcarbinemk2_kn_mag2</modelName>
+			<txdName>w_ar_specialcarbinemk2_kn_mag2</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_ar_specialcarbinemk2_helo</modelName>
+			<txdName>w_ar_specialcarbinemk2_helo</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_ar_specialcarbinemk2_oni</modelName>
+			<txdName>w_ar_specialcarbinemk2_oni</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_ar_specialcarbinemk2_oni_mag1</modelName>
+			<txdName>w_ar_specialcarbinemk2_oni_mag1</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_ar_specialcarbinemk2_oni_mag2</modelName>
+			<txdName>w_ar_specialcarbinemk2_oni_mag2</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_ar_specialcarbinemk2_cinza</modelName>
+			<txdName>w_ar_specialcarbinemk2_cinza</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_ar_specialcarbinemk2_cinza_mag2</modelName>
+			<txdName>w_ar_specialcarbinemk2_cinza_mag2</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_ar_specialcarbinemk2_battle</modelName>
+			<txdName>w_ar_specialcarbinemk2_battle</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_ar_specialcarbinemk2_battle_mag1</modelName>
+			<txdName>w_ar_specialcarbinemk2_battle_mag1</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_ar_specialcarbinemk2_battle_mag2</modelName>
+			<txdName>w_ar_specialcarbinemk2_battle_mag2</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_ar_pl_g3_mk2_toxic</modelName>
+			<txdName>w_ar_pl_g3_mk2_toxic</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_ar_pl_g3_mk2_toxic_mag1</modelName>
+			<txdName>w_ar_pl_g3_mk2_toxic_mag1</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_ar_specialcarbinemk2_nova</modelName>
+			<txdName>w_ar_specialcarbinemk2_nova</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_ar_specialcarbinemk2_nova_mag1</modelName>
+			<txdName>w_ar_specialcarbinemk2_nova_mag1</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_sb_pl_arma_gel</modelName>
+			<txdName>w_sb_pl_arma_gel</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_sb_pl_arma_gel_mag1</modelName>
+			<txdName>w_sb_pl_arma_gel_mag1</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_ar_pl_g3_de_agua</modelName>
+			<txdName>w_ar_pl_g3_de_agua</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_ar_pl_g3_de_agua_mag1</modelName>
+			<txdName>w_ar_pl_g3_de_agua_mag1</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_ar_pl_g3_game</modelName>
+			<txdName>w_ar_pl_g3_game</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_ar_pl_g3_game_mag1</modelName>
+			<txdName>w_ar_pl_g3_game_mag1</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_ar_specialcarbinemk2_ghosted</modelName>
+			<txdName>w_ar_specialcarbinemk2_ghosted</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_ar_specialcarbinemk2_ghosted_mag1</modelName>
+			<txdName>w_ar_specialcarbinemk2_ghosted_mag1</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_ar_specialcarbinemk2_ghosted_mag2</modelName>
+			<txdName>w_ar_specialcarbinemk2_ghosted_mag2</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_ar_specialcarbinemk2_lv</modelName>
+			<txdName>w_ar_specialcarbinemk2_lv</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_ar_specialcarbinemk2_lv_mag1</modelName>
+			<txdName>w_ar_specialcarbinemk2_lv_mag1</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_ar_specialcarbinemk2_lv_mag2</modelName>
+			<txdName>w_ar_specialcarbinemk2_lv_mag2</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_ar_specialcarbinemk2_linha</modelName>
+			<txdName>w_ar_specialcarbinemk2_linha</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_ar_specialcarbinemk2_linha_mag2</modelName>
+			<txdName>w_ar_specialcarbinemk2_linha_mag2</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_ar_specialcarbinemk2_brancacorrente</modelName>
+			<txdName>w_ar_specialcarbinemk2_brancacorrente</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_ar_specialcarbinemk2_brancacorrente_mag1</modelName>
+			<txdName>w_ar_specialcarbinemk2_brancacorrente_mag1</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_ar_specialcarbinemk2_brancacorrente_mag2</modelName>
+			<txdName>w_ar_specialcarbinemk2_brancacorrente_mag2</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_ar_specialcarbinemk2_rgx</modelName>
+			<txdName>w_ar_specialcarbinemk2_rgx</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_ar_specialcarbinemk2_rgx_mag</modelName>
+			<txdName>w_ar_specialcarbinemk2_rgx_mag</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_ar_specialcarbinemk2_saq</modelName>
+			<txdName>w_ar_specialcarbinemk2_saq</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_ar_specialcarbinemk2_saq_mag</modelName>
+			<txdName>w_ar_specialcarbinemk2_saq_mag</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_ar_specialcarbinemk2_sing</modelName>
+			<txdName>w_ar_specialcarbinemk2_sing</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+		<Item>
+			<modelName>w_ar_specialcarbinemk2_sing_mag</modelName>
+			<txdName>w_ar_specialcarbinemk2_sing_mag</txdName>
+			<ptfxAssetName>null</ptfxAssetName>
+			<lodDist value="50" />
+		</Item>
+	</InitDatas>
+</CWeaponModelInfo__InitDataList>

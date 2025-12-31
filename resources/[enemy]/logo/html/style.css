@@ -1,0 +1,7 @@
+#logo {
+  width: 150px;
+  height: 130px;
+  position: absolute;
+  top: 30px;
+  right: 20px; /* antes era 50px */
+}
